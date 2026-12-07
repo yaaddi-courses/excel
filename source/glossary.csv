@@ -1,0 +1,115 @@
+term,definition,link,introduced_by_card_id,article
+Workbook,An Excel file (usually ending in .xlsx) that holds one or more worksheets together.,,1,01-navigating-the-grid#workbook
+Worksheet,A single grid tab inside a workbook made of rows and columns where you enter data.,,1,01-navigating-the-grid#worksheet
+Worksheets,A single grid tab inside a workbook made of rows and columns where you enter data.,,1,01-navigating-the-grid#worksheet
+Cell,"A single box in a worksheet grid where one column letter and one row number meet, such as A1.",,7,01-navigating-the-grid#cell
+Cells,"A single box in a worksheet grid where one column letter and one row number meet, such as A1.",,7,01-navigating-the-grid#cell
+Cell range,"A rectangular block of two or more cells written with a colon between corners, such as A1:B5.",,7,01-navigating-the-grid#cell-range
+Formula,An expression starting with an equals sign (=) that calculates a value inside a cell.,,13,01-navigating-the-grid#formula
+Formulas,An expression starting with an equals sign (=) that calculates a value inside a cell.,,13,01-navigating-the-grid#formula
+Formula Bar,The wide box above the grid that displays and lets you edit the real calculation or value inside the active cell.,,13,01-navigating-the-grid#formula-bar
+Name Box,The small box beside the top input bar that shows the selected cell address or named block.,,13,01-navigating-the-grid#name-box
+AutoFill,The drag-handle feature that copies a cell or continues a pattern like dates or numbers down a column.,,27,02-formatting-and-references#autofill
+Flash Fill,"A pattern-matching tool (Ctrl+E) that automatically splits, combines, or reformats text based on one example you type.",,27,02-formatting-and-references#flash-fill
+Number format,"A display rule that changes how a number looks—such as currency, percent, or date—without changing its stored value.",,33,02-formatting-and-references#number-format
+Relative reference,A normal cell address like A1 that automatically shifts its row and column when copied to another cell.,,38,02-formatting-and-references#relative-reference
+Absolute reference,A fixed cell address with dollar signs like $A$1 that stays fixed on the exact same cell when copied.,,38,02-formatting-and-references#absolute-reference
+Absolute references,A fixed cell address with dollar signs like $A$1 that stays fixed on the exact same cell when copied.,,38,02-formatting-and-references#absolute-reference
+Mixed reference,A cell address where only the row (A$1) or only the column ($A1) is locked with a dollar sign.,,38,02-formatting-and-references#mixed-reference
+AutoSum,A shortcut (Alt+=) that automatically inserts a SUM formula for the adjacent block of numbers.,,46,03-basic-aggregations#autosum
+SUM(),The function that adds up all numeric values in the cells or ranges you pass to it. E.g. =SUM(B2:B10) adds cells B2 through B10.,,52,03-basic-aggregations#sum
+AVERAGE(),"The function that calculates the arithmetic mean of numbers in a range while ignoring blank cells and text. E.g. =AVERAGE(10, 20, 30) returns 20.",,52,03-basic-aggregations#average
+COUNT(),"The function that counts how many cells in a range contain numbers, ignoring text and blanks. E.g. =COUNT(A1:A3) on {5, ""N/A"", 10} returns 2.",,58,03-basic-aggregations#count
+COUNTA,"The function that counts every non-empty cell in a range, including text, numbers, and errors. E.g. =COUNTA(A1:A3) on {5, ""N/A"", 10} returns 3.",,58,03-basic-aggregations#counta
+MIN(),"The function that returns the smallest numeric value in a range. E.g. =MIN(12, 4, 19) returns 4.",,58,03-basic-aggregations#min
+MAX(),"The function that returns the largest numeric value in a range. E.g. =MAX(12, 4, 19) returns 19.",,58,03-basic-aggregations#max
+Paste Values,A paste option that replaces live formulas with their static calculated results so numbers no longer recalculate.,,68,03-basic-aggregations#paste-values
+IF(),"A logic function that tests a condition and returns one value when true and another when false. E.g. =IF(A1>=60, ""Pass"", ""Fail"") returns ""Pass"" when A1 is 70.",,77,04-logic-and-errors#if
+AND(),"A logic function that returns TRUE only when every condition inside it is true. E.g. =AND(5>0, 2>0) returns TRUE.",,77,04-logic-and-errors#and
+OR(),"A logic function that returns TRUE when at least one condition inside it is true. E.g. =OR(5>0, 0>1) returns TRUE.",,77,04-logic-and-errors#or
+IFS(),"A modern function that checks multiple conditions in order without needing nested IF calls. E.g. =IFS(A1>=90, ""A"", A1>=80, ""B"") returns ""B"" for 85.",,85,04-logic-and-errors#ifs
+SWITCH(),"A function that compares one expression against a list of exact values and returns the matching result. E.g. =SWITCH(2, 1, ""Mon"", 2, ""Tue"") returns ""Tue"".",,85,04-logic-and-errors#switch
+IFERROR,"An error-handling function that returns a fallback value whenever a formula produces any error. E.g. =IFERROR(10/0, 0) returns 0 instead of #DIV/0!.",,91,04-logic-and-errors#iferror
+IFNA,"An error-handling function that catches only #N/A missing-lookup errors while letting other errors stay visible. E.g. =IFNA(A1, ""Missing"") returns ""Missing"" when A1 is #N/A.",,91,04-logic-and-errors#ifna
+TRIM(),"A text function that strips leading, trailing, and extra repeated spaces from messy text. E.g. =TRIM("" Ada "") returns ""Ada"".",,97,05a-text-cleaning#trim
+LEN(),"A text function that returns the total character count of a string, including spaces. E.g. =LEN(""Excel"") returns 5.",,97,05a-text-cleaning#len
+LEFT(),"A text function that extracts a set number of characters from the start of a string. E.g. =LEFT(""INV-2026"", 3) returns ""INV"".",,97,05a-text-cleaning#left
+RIGHT(),"A text function that extracts a set number of characters from the end of a string. E.g. =RIGHT(""INV-2026"", 4) returns ""2026"".",,97,05a-text-cleaning#right
+MID(),"A text function that extracts characters from the middle of a string starting at a given position. E.g. =MID(""AB-99-CD"", 4, 2) returns ""99"".",,97,05a-text-cleaning#mid
+TEXTJOIN,"A function that combines text from multiple cells using a chosen delimiter and can skip empty cells. E.g. =TEXTJOIN("", "", TRUE, A1:C1) skips blanks and joins with commas.",,109,05b-text-joining-splitting#textjoin
+CONCAT,"A function that joins text from multiple ranges or strings together without inserting a delimiter. E.g. =CONCAT(""NY"", ""USA"") returns ""NYUSA"".",,109,05b-text-joining-splitting#concat
+TEXTBEFORE,"A modern function that returns all text appearing before a specified delimiter. E.g. =TEXTBEFORE(""ada@mail.com"", ""@"") returns ""ada"".",,109,05b-text-joining-splitting#textbefore
+TEXTAFTER,"A modern function that returns all text appearing after a specified delimiter. E.g. =TEXTAFTER(""ada@mail.com"", ""@"") returns ""mail.com"".",,109,05b-text-joining-splitting#textafter
+TODAY(),A volatile date function that returns the current system date without a time component. E.g. =TODAY() returns 2026-12-02 without a time.,,119,05c-date-functions#today
+NOW(),A volatile date function that returns both the current date and the current time. E.g. =NOW() returns 2026-12-02 09:00.,,119,05c-date-functions#now
+EDATE,"A date function that shifts a start date forward or backward by an exact number of months. E.g. =EDATE(""2026-02-10"", 2) returns 2026-04-10.",,119,05c-date-functions#edate
+EOMONTH,"A date function that returns the last calendar day of the month, a given number of months away. E.g. =EOMONTH(""2026-02-10"", 0) returns 2026-02-28.",,119,05c-date-functions#eomonth
+NETWORKDAYS,"A date function that counts working weekdays between two dates while optionally excluding holidays. E.g. =NETWORKDAYS(""2026-02-09"", ""2026-02-15"") returns 5.",,119,05c-date-functions#networkdays
+SUMIF,"A function that adds cells in a range that satisfy a single condition. E.g. =SUMIF(A1:A3, ""NY"", B1:B3) adds B rows where A is ""NY"".",,131,06-conditional-aggregations#sumif
+COUNTIF,"A function that counts how many cells in a range meet a single condition. E.g. with 5, 15 and 25 in A1:A3, =COUNTIF(A1:A3, "">10"") returns 2.",,131,06-conditional-aggregations#countif
+AVERAGEIF,"A function that calculates the average of cells matching a single condition. E.g. =AVERAGEIF(A1:A3, ""A"", B1:B3) averages B rows where A is ""A"".",,131,06-conditional-aggregations#averageif
+SUMIFS,"A function that adds cells in a sum range only where all specified criteria ranges pass. E.g. =SUMIFS(C1:C3, A1:A3, ""NY"", B1:B3, "">50"") sums matching rows.",,139,06-conditional-aggregations#sumifs
+COUNTIFS,"A function that counts rows matching multiple conditions across one or more ranges. E.g. =COUNTIFS(A1:A3, ""NY"", B1:B3, "">50"") counts matching rows.",,139,06-conditional-aggregations#countifs
+AVERAGEIFS,"A function that calculates the average of cells that satisfy multiple conditions at once. E.g. =AVERAGEIFS(C1:C3, A1:A3, ""NY"", B1:B3, "">20"") averages matching rows.",,139,06-conditional-aggregations#averageifs
+Wildcard,A special placeholder symbol—asterisk (*) for any text or question mark (?) for one character—used in criteria.,,139,06-conditional-aggregations#wildcard
+Wildcards,A special placeholder symbol—asterisk (*) for any text or question mark (?) for one character—used in criteria.,,139,06-conditional-aggregations#wildcard
+VLOOKUP,"A classic lookup function that searches the leftmost column of a table and returns a value to its right. E.g. =VLOOKUP(2, A1:B2, 2, FALSE) returns ""Bob"" from column 2.",,149,07-lookups-vlookup-to-xlookup#vlookup
+HLOOKUP,"A classic lookup function that searches the top row of a table and returns a value from a row below. E.g. =HLOOKUP(""Feb"", A1:B2, 2, FALSE) returns 20 from row 2.",,149,07-lookups-vlookup-to-xlookup#hlookup
+INDEX(),"A lookup function that returns the value at a specific row and column position inside a range. E.g. =INDEX({""Pen"",""Book"",""Bag""}, 2) returns ""Book"".",,155,07-lookups-vlookup-to-xlookup#index
+MATCH(),"A lookup function that searches a row or column and returns the numeric position of a matching item. E.g. =MATCH(""Dog"", {""Cat"",""Dog"",""Bird""}, 0) returns 2.",,155,07-lookups-vlookup-to-xlookup#match
+XLOOKUP,"The modern lookup function that searches any column or row in either direction and supports a built-in fallback. E.g. =XLOOKUP(102, A2:A4, B2:B4, ""None"") returns ""Bob"".",,161,07-lookups-vlookup-to-xlookup#xlookup
+Dynamic array,A formula result that automatically spills into neighboring empty cells without dragging the formula down.,,172,08-dynamic-arrays#dynamic-array
+FILTER(),"A dynamic array function that returns only the rows or columns of a range that meet your conditions. E.g. =FILTER(A1:A2, B1:B2>50) returns ""Bag"".",,172,08-dynamic-arrays#filter
+SORT(),A dynamic array function that sorts a range by a specified column index in ascending or descending order. E.g. =SORT({30;10;20}) returns {10;20;30}.,,178,08-dynamic-arrays#sort
+SORTBY,"A dynamic array function that sorts one range based on the values in one or more other ranges. E.g. =SORTBY(A1:A3, B1:B3, -1) orders A1:A3 by B1:B3 descending.",,178,08-dynamic-arrays#sortby
+UNIQUE(),"A dynamic array function that extracts a deduplicated list of distinct values from a range. E.g. =UNIQUE({""NY"";""CA"";""NY""}) returns {""NY"";""CA""}.",,178,08-dynamic-arrays#unique
+Excel Table,"A structured data range created with Ctrl+T that auto-expands, names columns, and updates formulas dynamically.",,186,09-tables-and-cleaning#excel-table
+Excel Tables,"A structured data range created with Ctrl+T that auto-expands, names columns, and updates formulas dynamically.",,186,09-tables-and-cleaning#excel-table
+Structured reference,"A readable formula syntax using Table and column names, such as Sales[Amount], instead of cell coordinates.",,186,09-tables-and-cleaning#structured-reference
+Structured references,"A readable formula syntax using Table and column names, such as Sales[Amount], instead of cell coordinates.",,186,09-tables-and-cleaning#structured-reference
+AutoFilter,The dropdown filter arrows on header rows (toggled with Ctrl+Shift+L) used to hide non-matching rows.,,192,09-tables-and-cleaning#autofilter
+Remove Duplicates,A built-in data-cleaning tool that permanently deletes repeated rows based on selected key columns.,,192,09-tables-and-cleaning#remove-duplicates
+Text to Columns,A wizard that splits a single column of delimited or fixed-width text into multiple separate columns.,,192,09-tables-and-cleaning#text-to-columns
+Conditional Formatting,"A rule that automatically changes cell colors, icons, or data bars based on cell values or custom formulas.",,200,09-tables-and-cleaning#conditional-formatting
+Data Validation,"A rule that restricts what users can type into a cell, commonly used to create dropdown lists.",,200,09-tables-and-cleaning#data-validation
+PivotTable,"An interactive summary table that groups, slices, and aggregates thousands of rows without writing formulas.",,206,10-pivottables-and-dashboards#pivottable
+PivotTables,"An interactive summary table that groups, slices, and aggregates thousands of rows without writing formulas.",,206,10-pivottables-and-dashboards#pivottable
+Value Field Settings,"The PivotTable menu that switches a metric between Sum, Count, Average, or % of Grand Total.",,206,10-pivottables-and-dashboards#value-field-settings
+Calculated Field,A custom formula created inside a PivotTable that computes a new metric from existing summary fields.,,206,10-pivottables-and-dashboards#calculated-field
+Calculated Fields,A custom formula created inside a PivotTable that computes a new metric from existing summary fields.,,206,10-pivottables-and-dashboards#calculated-field
+Slicer,A visual button panel that filters one or more PivotTables or Excel Tables with a single click.,,214,10-pivottables-and-dashboards#slicer
+Slicers,A visual button panel that filters one or more PivotTables or Excel Tables with a single click.,,214,10-pivottables-and-dashboards#slicer
+Timeline,"A visual date-range slider control used to filter PivotTables by days, months, quarters, or years.",,214,10-pivottables-and-dashboards#timeline
+Timelines,"A visual date-range slider control used to filter PivotTables by days, months, quarters, or years.",,214,10-pivottables-and-dashboards#timeline
+PivotChart,A chart linked directly to a PivotTable that updates automatically as you filter or rearrange fields.,,214,10-pivottables-and-dashboards#pivotchart
+PivotCharts,A chart linked directly to a PivotTable that updates automatically as you filter or rearrange fields.,,214,10-pivottables-and-dashboards#pivotchart
+Sparkline,"A tiny, word-sized trend chart placed inside a single worksheet cell next to its data.",,214,10-pivottables-and-dashboards#sparkline
+Sparklines,"A tiny, word-sized trend chart placed inside a single worksheet cell next to its data.",,214,10-pivottables-and-dashboards#sparkline
+Power Query,Excel's built-in Get & Transform engine that records repeatable data-cleaning steps from external files.,,224,11-power-query#power-query
+Unpivot,"A Power Query transformation that turns wide column headers (like Jan, Feb, Mar) into tidy tall rows.",,224,11-power-query#unpivot
+Merge Queries,A Power Query operation that joins two tables side by side using a matching key column.,,230,11-power-query#merge-queries
+Append Queries,A Power Query operation that stacks rows from two or more tables with matching columns vertically.,,230,11-power-query#append-queries
+Copilot in Excel,"An AI assistant in Microsoft 365 that drafts formulas, highlights trends, and builds summaries inside Excel Tables.",,236,12-modern-excel-copilot-python#copilot-in-excel
+Python in Excel,A native integration using the =PY function to run Python and Pandas analysis directly inside Excel cells.,,240,12-modern-excel-copilot-python#python-in-excel
+xl() function,"The helper function inside =PY formulas that reads an Excel cell, range, or Excel Table into Python. E.g. =PY(df = xl(""A1:C10"", headers=True)) loads A1:C10 into Pandas.",,240,12-modern-excel-copilot-python#xl-function
+Custom Sort,"The Data tab dialog that orders rows by one or more columns, level by level.",,266,14-sorting-sheets-printing#custom-sort
+Freeze Panes,A View tab setting that holds chosen rows or columns still while you scroll.,,271,14-sorting-sheets-printing#freeze-panes
+Sheet reference,"A cell address that starts with a tab name and !, so it reads from that tab.",,275,14-sorting-sheets-printing#sheet-reference
+Print Area,The block of cells you have marked as the only part to print.,,279,14-sorting-sheets-printing#print-area
+Print Titles,A page setting that repeats chosen heading rows or columns on every printed page.,,279,14-sorting-sheets-printing#print-titles
+#DIV/0!,The error shown when a calculation divides by zero or by an empty cell.,,285,15-errors-and-rounding#div-zero
+#NAME?,The error shown when Excel does not recognize a word typed in a calculation.,,285,15-errors-and-rounding#name-error
+#REF!,The error shown when a calculation points to a cell that no longer exists.,,291,15-errors-and-rounding#ref-error
+#VALUE!,"The error shown when a calculation gets the wrong kind of input, such as text.",,291,15-errors-and-rounding#value-error
+ROUND(),"A function that rounds a number to a chosen count of digits. E.g. =ROUND(2.346, 2) returns 2.35.",,297,15-errors-and-rounding#round
+Column chart,A chart that uses upright bars to compare values across groups.,,306,16-charts#column-chart
+Line chart,A chart that joins points with a line to show change over time.,,306,16-charts#line-chart
+Pie chart,A round chart cut into slices that show each share of one total.,,312,16-charts#pie-chart
+Axis title,A label beside a chart axis that says what is measured there.,,316,16-charts#axis-title
+Legend,The key on a chart that links each color or marker to its series.,,316,16-charts#legend
+Percent of total,"One part divided by the whole, usually shown with the percentage format.",,326,17-percentages-and-names#percent-of-total
+Percentage change,"The difference between new and old values, divided by the old value.",,330,17-percentages-and-names#percentage-change
+Named range,A cell or block that you have given a readable name to use in calculations.,,334,17-percentages-and-names#named-range
+Protect Sheet,A Review tab command that stops changes to locked parts of one tab.,,342,18-protection-and-goal-seek#protect-sheet
+Cell lock,A setting that refuses typing in a box once its tab is protected.,,342,18-protection-and-goal-seek#cell-lock
+Goal Seek,A What-If Analysis tool that adjusts one input until a result hits your target.,,348,18-protection-and-goal-seek#goal-seek

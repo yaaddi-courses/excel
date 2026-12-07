@@ -1,0 +1,24 @@
+{
+  "id": "4a9e2c81b703",
+  "title": "Microsoft Excel",
+  "description": "Master Microsoft Excel from grid basics and essential formulas to XLOOKUP, dynamic arrays, charts, PivotTables, Power Query, Copilot, and Python in Excel. For general AI prompting habits, see AI at Work; for Python fundamentals, see Python Basics.",
+  "image": "cover.png",
+  "file": "excel.yaaddi",
+  "minAppVersion": "1.2.0",
+  "version": "0.1.0",
+  "tags": [
+    "excel",
+    "spreadsheets",
+    "data-analysis",
+    "productivity",
+    "beginner"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-02",
+      "notes": "First release: 18 decks, 412 cards, and 19 articles on Excel from formulas to PivotTables, Power Query, Copilot, and Python in Excel."
+    }
+  ],
+  "yaaddiFile": "excel.yaaddi"
+}

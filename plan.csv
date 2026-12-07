@@ -1,0 +1,56 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Excel Foundations,Navigating the Grid,A workbook holds one or more worksheets.,1,Workbook|Worksheet,Workbook|Worksheet,teach,1
+Excel Foundations,Navigating the Grid,Every cell sits where a column and row meet.,1,Cell|Cell range,Cell|Cell range,teach,7
+Excel Foundations,Navigating the Grid,Every Excel Formula starts with an equals sign (=) in the Formula Bar.,1,Formula|Formula Bar|Name Box,Formula|Formula Bar|Name Box,teach,13
+Excel Foundations,Navigating the Grid,Jump to the edge of data with Ctrl + Arrow.,1,Ctrl + Arrow|Ctrl + Shift + Arrow,,teach,21
+Excel Foundations,"Data Entry, Formatting & References",AutoFill drags patterns while Flash Fill learns text examples.,1,AutoFill|Flash Fill,AutoFill|Flash Fill,teach,27
+Excel Foundations,"Data Entry, Formatting & References",Number formats change display without changing stored values.,1,Number format,Number format,teach,33
+Excel Foundations,"Data Entry, Formatting & References",Dollar signs lock cell references when copying formulas.,1,Relative reference|Absolute reference|Mixed reference,Relative reference|Absolute reference|Mixed reference,teach,38
+Excel Foundations,Basic Formulas & Aggregations,AutoSum inserts a quick SUM Formula with Alt + =.,1,AutoSum,AutoSum,teach,46
+Excel Foundations,Basic Formulas & Aggregations,SUM and AVERAGE summarize numeric ranges.,1,SUM()|AVERAGE(),SUM()|AVERAGE(),teach,52
+Excel Foundations,Basic Formulas & Aggregations,COUNT counts numbers while COUNTA counts all non-empty cells.,1,COUNT()|COUNTA|MIN()|MAX(),COUNT()|COUNTA|MIN()|MAX(),teach,58
+Excel Foundations,Basic Formulas & Aggregations,Paste Values freezes formula results into static numbers.,1,Paste Values,Paste Values,teach,68
+Excel Foundations,Basic Formulas & Aggregations,Foundations checkpoint: references and basic aggregations.,1,Relative reference|Absolute reference|SUM()|COUNT(),,review,72
+Excel Foundations,"Sorting, Sheets & Printing",Custom Sort reorders whole rows by chosen columns.,1,Custom Sort,Custom Sort,teach,266
+Excel Foundations,"Sorting, Sheets & Printing",Freeze Panes keeps headings visible while you scroll.,1,Freeze Panes,Freeze Panes,teach,271
+Excel Foundations,"Sorting, Sheets & Printing",A Sheet reference pulls a value from another Worksheet.,1,Sheet reference,Sheet reference,teach,275
+Excel Foundations,"Sorting, Sheets & Printing",Print Area and Print Titles control printed pages.,1,Print Area|Print Titles,Print Area|Print Titles,teach,279
+Excel Foundations,Error Values & Rounding,#DIV/0! means dividing by zero; #NAME? means unknown text.,1,#DIV/0!|#NAME?,#DIV/0!|#NAME?,teach,285
+Excel Foundations,Error Values & Rounding,#REF! means a lost cell; #VALUE! means wrong type.,1,#REF!|#VALUE!,#REF!|#VALUE!,teach,291
+Excel Foundations,Error Values & Rounding,ROUND() changes the stored number to set digits.,1,ROUND(),ROUND(),teach,297
+Excel Foundations,Error Values & Rounding,"Sorting, sheets and errors checkpoint.",1,Custom Sort|Sheet reference|#DIV/0!|ROUND(),,review,302
+Excel Foundations,Percentages & Named Ranges,Percent of total divides each part by the total.,1,Percent of total,Percent of total,teach,326
+Excel Foundations,Percentages & Named Ranges,Percentage change compares the difference with the old value.,1,Percentage change,Percentage change,teach,330
+Excel Foundations,Percentages & Named Ranges,A Named range gives cells a readable name.,1,Named range,Named range,teach,334
+Excel Foundations,Percentages & Named Ranges,Percentages and names checkpoint.,1,Percent of total|Percentage change|Named range|SUM(),,review,338
+Core Functions & Logic,Conditional Logic & Error Handling,IF returns one result when true and another when false.,2,IF()|AND()|OR(),IF()|AND()|OR(),teach,77
+Core Functions & Logic,Conditional Logic & Error Handling,IFS and SWITCH handle multiple branches cleanly.,2,IFS()|SWITCH(),IFS()|SWITCH(),teach,85
+Core Functions & Logic,Conditional Logic & Error Handling,IFERROR and IFNA catch formula errors gracefully.,2,IFERROR|IFNA,IFERROR|IFNA,teach,91
+Core Functions & Logic,Text & Date Functions,TRIM removes extra spaces and LEN counts characters.,2,TRIM()|LEN()|LEFT()|RIGHT()|MID(),TRIM()|LEN()|LEFT()|RIGHT()|MID(),teach,97
+Core Functions & Logic,Text & Date Functions,TEXTJOIN and CONCAT combine strings across cells.,2,TEXTJOIN|CONCAT|TEXTBEFORE|TEXTAFTER,TEXTJOIN|CONCAT|TEXTBEFORE|TEXTAFTER,teach,109
+Core Functions & Logic,Text & Date Functions,TODAY and NOW return live system dates.,2,TODAY()|NOW()|EDATE|EOMONTH|NETWORKDAYS,TODAY()|NOW()|EDATE|EOMONTH|NETWORKDAYS,teach,119
+Core Functions & Logic,Conditional Aggregations,SUMIF and COUNTIF test a single condition.,2,SUMIF|COUNTIF|AVERAGEIF,SUMIF|COUNTIF|AVERAGEIF,teach,131
+Core Functions & Logic,Conditional Aggregations,SUMIFS and COUNTIFS test multiple conditions with wildcards.,2,SUMIFS|COUNTIFS|AVERAGEIFS|Wildcard,SUMIFS|COUNTIFS|AVERAGEIFS|Wildcard,teach,139
+Lookups & Dynamic Arrays,Classic Lookups: VLOOKUP & INDEX/MATCH,VLOOKUP searches the leftmost column and breaks on inserts.,3,VLOOKUP|HLOOKUP,VLOOKUP|HLOOKUP,teach,149
+Lookups & Dynamic Arrays,Classic Lookups: VLOOKUP & INDEX/MATCH,INDEX and MATCH pair together to look up any column.,3,INDEX()|MATCH(),INDEX()|MATCH(),teach,155
+Lookups & Dynamic Arrays,Modern Lookups: XLOOKUP,XLOOKUP searches in any direction with a built-in fallback.,3,XLOOKUP,XLOOKUP,teach,161
+Lookups & Dynamic Arrays,Modern Lookups: XLOOKUP,Core Functions & Lookups checkpoint.,3,IFERROR|SUMIFS|XLOOKUP|INDEX(),,review,167
+Lookups & Dynamic Arrays,Dynamic Array Formulas,Dynamic array formulas spill results into neighboring cells.,3,Dynamic array|FILTER(),Dynamic array|FILTER(),teach,172
+Lookups & Dynamic Arrays,Dynamic Array Formulas,SORT and UNIQUE clean and order spilled lists automatically.,3,SORT()|SORTBY|UNIQUE(),SORT()|SORTBY|UNIQUE(),teach,178
+Tables & Analysis,Excel Tables & Data Cleaning,Ctrl + T turns a range into an auto-expanding Excel Table.,3,Excel Table|Structured reference,Excel Table|Structured reference,teach,186
+Tables & Analysis,Excel Tables & Data Cleaning,AutoFilter and cleaning tools tidy messy datasets fast.,3,AutoFilter|Remove Duplicates|Text to Columns,AutoFilter|Remove Duplicates|Text to Columns,teach,192
+Tables & Analysis,Excel Tables & Data Cleaning,Conditional Formatting highlights patterns and Data Validation restricts input.,3,Conditional Formatting|Data Validation,Conditional Formatting|Data Validation,teach,200
+Tables & Analysis,Charts,A Column chart compares groups; a Line chart shows trends.,3,Column chart|Line chart,Column chart|Line chart,teach,306
+Tables & Analysis,Charts,A Pie chart shows parts of one whole.,3,Pie chart,Pie chart,teach,312
+Tables & Analysis,Charts,"Chart title, Axis title and Legend explain a chart.",3,Axis title|Legend,Axis title|Legend,teach,316
+Tables & Analysis,Charts,Tables and charts checkpoint.,3,Excel Table|AutoFilter|Line chart|Pie chart,,review,322
+Tables & Analysis,PivotTables & Dashboards,PivotTables summarize thousands of rows without formulas.,4,PivotTable|Value Field Settings|Calculated Field,PivotTable|Value Field Settings|Calculated Field,teach,206
+Tables & Analysis,PivotTables & Dashboards,Slicers and Timelines filter PivotTables interactively.,4,Slicer|Timeline|PivotChart|Sparkline,Slicer|Timeline|PivotChart|Sparkline,teach,214
+Tables & Analysis,Protection & Goal Seek,Protect Sheet switches on each Cell lock.,4,Protect Sheet|Cell lock,Protect Sheet|Cell lock,teach,342
+Tables & Analysis,Protection & Goal Seek,Goal Seek finds the input that reaches a target.,4,Goal Seek,Goal Seek,teach,348
+Tables & Analysis,Protection & Goal Seek,Protection and analysis checkpoint.,4,Protect Sheet|Goal Seek|PivotTable,,review,352
+Automation & Modern Excel,Power Query (Get & Transform),Power Query records repeatable cleaning steps from external files.,4,Power Query|Unpivot,Power Query|Unpivot,teach,224
+Automation & Modern Excel,Power Query (Get & Transform),Merge joins tables side by side while Append stacks rows.,4,Merge Queries|Append Queries,Merge Queries|Append Queries,teach,230
+Automation & Modern Excel,Modern Excel: Copilot & Python,Copilot in Excel drafts formulas and insights on Excel Tables.,5,Copilot in Excel,Copilot in Excel,teach,236
+Automation & Modern Excel,Modern Excel: Copilot & Python,Python in Excel runs =PY and xl() inside grid cells.,5,Python in Excel|xl() function,Python in Excel|xl() function,teach,240
+Automation & Modern Excel,Modern Excel: Copilot & Python,"Final checkpoint: Tables, PivotTables, Power Query and Modern Excel.",5,Excel Table|PivotTable|Power Query|XLOOKUP,,review,246

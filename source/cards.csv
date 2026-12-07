@@ -1,0 +1,413 @@
+id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,explanation
+1,1,multiple_choice,main,,What holds one or more Worksheet tabs together?,Workbook|Worksheet|Tab|Folder,0,,,"A Workbook is the .xlsx file, and each grid tab inside it is a Worksheet."
+2,1,true_false,preview,1,A Workbook holds one or more Worksheet tabs.,,true,,,"Yes, a Workbook is the .xlsx file containing one or more Worksheet tabs."
+3,1,select_blank,exercise,1,Each grid tab inside a Workbook is a ___.,Workbook|Worksheet|File|Sheet1,1,,,Each individual tab of rows and columns inside a Workbook is a Worksheet.
+4,1,multiple_choice,exercise,1,Which extension marks a standard Excel Workbook?,.docx|.pptx|.xlsx|.txt,2,,,Modern Excel Workbooks save as .xlsx files containing one or more Worksheets.
+5,1,match_pairs,exercise,1,Match each Excel part to its role.,Workbook↔Whole .xlsx file|Worksheet↔Single grid tab,,,,A Workbook is the full file; a Worksheet is one grid tab inside it.
+6,1,categorize,exercise,1,Sort items into Workbook or Worksheet.,Saved as .xlsx↔Workbook|Holds multiple tabs↔Workbook|One grid tab↔Worksheet|Has row numbers↔Worksheet,,,,The Workbook is the outer .xlsx file; each Worksheet is one grid tab.
+7,1,multiple_choice,main,,What is a block like A1:B5 called?,Workbook|Cell range|Cell|Worksheet,1,,,"A Cell sits where a column and row meet; a block like A1:B5 is a Cell range, not a Workbook or Worksheet."
+8,1,true_false,preview,7,A Cell sits where a column and row meet.,,true,,,"Yes, a Cell is one box like A1, and a Cell range is a block like A1:B5."
+9,1,select_blank,exercise,7,Column B and row 4 meet at ___ B4.,Workbook|Worksheet|Cell|Cell range,2,,,Every intersection of one column letter and one row number is a Cell.
+10,1,multiple_choice,exercise,7,Which symbol separates corners in a Cell range?,Semicolon|Slash|Hash|Colon,3,,,"Excel writes a Cell range with a colon between corners, such as A1:C10."
+11,1,match_pairs,exercise,7,Match each example to its Excel term.,C3↔Cell|A1:C5↔Cell range|Tab 1↔Worksheet|Sales.xlsx↔Workbook,,,,"C3 is a single Cell, A1:C5 is a Cell range, Tab 1 is a Worksheet, and Sales.xlsx is a Workbook."
+12,1,select_blank,exercise,7,A1:D10 selects a rectangular ___.,Cell|Worksheet|Cell range|Workbook,2,,,Any multi-cell rectangle from top-left to bottom-right is a Cell range.
+13,1,multiple_choice,main,,Which bar shows a Cell's real underlying calculation?,Name Box|Formula Bar|Worksheet|Workbook,1,grid_formula_bar.png,,A Formula starts with = and shows in the Formula Bar; the Name Box shows the address. Worksheet and Workbook are not bars.
+14,1,true_false,preview,13,A Formula starts with = in the Formula Bar.,,true,grid_formula_bar.png,,"Yes, the Formula Bar shows the real contents, while the Name Box shows the address."
+15,1,select_blank,exercise,13,The ___ displays the active Cell address like B4.,Formula Bar|Workbook|Name Box|Cell range,2,grid_formula_bar.png,,The Name Box sits beside the Formula Bar and displays the selected Cell or range.
+16,1,multiple_choice,exercise,13,Where do you type to jump straight to Z100?,Cell|Worksheet|Formula Bar|Name Box,3,,,Typing an address like Z100 into the Name Box and pressing Enter jumps straight there.
+17,1,match_pairs,exercise,13,Match each Excel element to what it shows.,Formula Bar↔Real cell contents|Name Box↔Active cell address|Cell↔One grid box|Cell range↔Block like A1:B5,,grid_formula_bar.png,,The Formula Bar shows contents; the Name Box shows the address.
+18,1,multiple_choice,exercise,13,Why check the Formula Bar instead of the Cell?,Resize columns|Hidden math|Add tab|Save file,1,grid_formula_bar.png,,"A Cell displays the calculated result, while the Formula Bar reveals the hidden expression."
+19,1,select_blank,exercise,13,Every Excel Formula begins with an ___ sign.,equals (=)|hash (#)|dollar ($)|colon (:),0,,,Typing = tells Excel to evaluate the Formula instead of storing plain text.
+20,1,multiple_choice,exercise,13,Which symbol starts a calculation in Excel?,=|#|$|:,0,,,Always start an Excel Formula with = in the cell or Formula Bar.
+21,1,multiple_choice,main,,Which shortcut jumps to the edge of data?,Ctrl+S|Ctrl+Z|Ctrl+Arrow|Ctrl+C,2,,,Ctrl+Arrow jumps to the last filled Cell before a blank; Ctrl+Shift+Arrow selects the Cell range down to that row.
+22,1,true_false,preview,21,Ctrl+Arrow jumps to the edge of data.,,true,,,"Yes, Ctrl+Arrow jumps across filled cells, and adding Shift selects the Cell range."
+23,1,select_blank,exercise,21,Press ___ to select down to the last row.,Ctrl+Down|Ctrl+B|Ctrl+P|Ctrl+Shift+Down,3,,,Adding Shift to Ctrl+Arrow extends the selection to build a Cell range.
+24,1,multiple_choice,exercise,21,What stops a Ctrl+Arrow jump early?,Blank cell|Bold text|Cell|Worksheet,0,,,"Ctrl+Arrow stops right before an empty Cell, so blank gaps break jumps."
+25,1,match_pairs,exercise,21,Match each shortcut to its navigation action.,Ctrl+Arrow↔Jump to edge|Ctrl+Shift+Arrow↔Select to edge|Name Box↔Jump to address,,,,Ctrl+Arrow moves; adding Shift selects the entire Cell range.
+26,1,multiple_choice,exercise,21,"Best way to select 5,000 filled rows fast?",Drag mouse|Ctrl+Shift+Down|Click rows|Scroll bar,1,,,Ctrl+Shift+Down selects thousands of contiguous rows in one keystroke.
+27,2,multiple_choice,main,,Which tool splits names from one typed example?,AutoFill|Name Box|Flash Fill|Formula Bar,2,,,Flash Fill (Ctrl+E) learns text patterns from an example; AutoFill drags series like months.
+28,2,true_false,preview,27,AutoFill drags patterns while Flash Fill learns text examples.,,true,,,"Yes, AutoFill extends series via the corner handle, and Flash Fill detects text patterns."
+29,2,select_blank,exercise,27,Drag the corner handle to extend dates using ___.,Flash Fill|AutoFill|Ctrl+Arrow|Name Box,1,,,AutoFill uses the small square handle at the bottom-right corner of a Cell.
+30,2,multiple_choice,exercise,27,Which shortcut runs Flash Fill?,Ctrl+T|Ctrl+S|Alt+=|Ctrl+E,3,,,Pressing Ctrl+E runs Flash Fill to fill the column from your typed example.
+31,2,match_pairs,exercise,27,Match each tool to its job.,"AutoFill↔Extend Jan, Feb|Flash Fill↔Split full names|Ctrl+Arrow↔Jump to edge",,,,AutoFill continues series; Flash Fill transforms text patterns.
+32,2,multiple_choice,exercise,27,Pull domain names from 500 emails using:,Flash Fill|AutoFill|Workbook|Worksheet,0,,,Type one domain next to the first email and press Ctrl+E for Flash Fill.
+33,2,multiple_choice,main,,What does a Number format change in a Cell?,Stored value|Cell address|Visual display|Worksheet name,2,,,"A Number format changes appearance, like Currency or Percent, not the stored number. Dates are stored as a Serial number."
+34,2,true_false,preview,33,A Number format changes display without changing stored values.,,true,,,"Yes, formatting 0.25 as 25% changes only how the Cell looks, not 0.25."
+35,2,select_blank,exercise,33,Formatting 0.5 as 50% keeps stored value ___.,50|0.5|0.05|5,1,,,Percentage Number format multiplies by 100 for display only; the Cell still stores 0.5.
+36,2,multiple_choice,exercise,33,How does Excel store a date internally?,Text|A color|A formula|Serial number,3,,,"Excel stores each date as a serial number, so you can subtract two dates."
+37,2,multiple_choice,exercise,33,"If ### fills a Cell, check Number format and:",Column width|Bad AutoFill|Wrong file|Missing tab,0,,,Pound signs (###) mean the Number format result is too wide for the column.
+38,2,multiple_choice,main,,Which reference stays fixed when copied anywhere?,Relative reference|Mixed reference|Absolute reference|Cell range,2,grid_abs_ref.png,,"Dollar signs lock references when copying calculations: $A$1 Absolute reference, A1 Relative reference, A$1 Mixed reference locks the row. F4 cycles."
+39,2,true_false,preview,38,Dollar signs lock references when copying calculations.,,true,grid_abs_ref.png,,"Yes: A1 is a Relative reference, $A$1 is an Absolute reference, and A$1/$A1 is Mixed."
+40,2,select_blank,exercise,38,Copying =A1*2 down one row changes A1 to ___.,$A$1|A2|$A2|B1,1,,,A Relative reference shifts automatically when copied across cells.
+41,2,multiple_choice,exercise,38,Which key cycles Relative and Absolute reference?,F2|Ctrl+E|Alt+=|F4,3,,,"Pressing F4 while editing a reference cycles A1, $A$1, A$1, and $A1."
+42,2,match_pairs,exercise,38,Match each reference to its type.,B2↔Relative reference|$B$2↔Absolute reference|$B2↔Mixed reference|B1:B5↔Cell range,,grid_abs_ref.png,,"No $ is Relative, two $ is Absolute, and one $ is a Mixed reference."
+43,2,multiple_choice,exercise,38,Lock tax reference $C$1 for prices A2:A10:,=A2*C1|=$A$2*C1|=A2*$C$1|=A$2*$C1,2,,,"Price A2 shifts per row (Relative reference), while $C$1 stays locked (Absolute reference)."
+44,2,select_blank,exercise,38,"In a grid, B$1 locks only the ___.",column|row|Workbook|Number format,1,,,The dollar sign before 1 in B$1 creates a Mixed reference locking row 1.
+45,2,multiple_choice,exercise,38,"In Mixed reference $A2, what stays locked?",Row 2|Both|Neither|Column A,3,,,"The dollar sign sits before A, so column A stays locked while row 2 shifts."
+46,3,multiple_choice,main,,What character must start every Excel Formula?,Hash (#)|Equals (=)|Dollar ($)|Colon (:),1,,,Start every Formula with =; press Alt+= to insert AutoSum quickly.
+47,3,true_false,preview,46,Every Excel Formula starts with an equals sign.,,true,grid_formula_bar.png,,"Yes, typing = starts a Formula, and Alt+= inserts AutoSum."
+48,3,select_blank,exercise,46,Press ___ to insert AutoSum below numbers.,Ctrl+E|F4|Alt+=|Ctrl+Arrow,2,,,AutoSum (Alt+=) detects adjacent numbers and writes the Formula automatically.
+49,3,multiple_choice,exercise,46,"In =2+3*4, what does Excel calculate first?",2+3|Left first|Nothing|3*4,3,,,"Excel follows math order (PEMDAS), multiplying 3*4 before adding 2 to get 14."
+50,3,code_fill,exercise,46,Complete the Formula multiplying A2 by B2.,=A2___B2|*,,,,Use * for multiplication in an Excel Formula.
+51,3,match_pairs,exercise,46,Match each symbol or shortcut to its purpose.,=↔Starts a Formula|Alt+=↔Inserts AutoSum|*↔Multiplies numbers|+↔Adds numbers,,,,"Equals starts a Formula, Alt+= inserts AutoSum, * multiplies and + adds."
+52,3,multiple_choice,main,,Which function calculates the mean of a range?,`SUM()`|AutoFill|`AVERAGE()`|Flash Fill,2,grid_sum_avg.png,,`AVERAGE()` divides the `SUM()` of numeric cells by how many numbers are in the range.
+53,3,true_false,preview,52,`SUM()` adds numbers and `AVERAGE()` finds their mean.,,true,grid_sum_avg.png,,"Yes, `SUM()` totals numeric values in a Cell range, while `AVERAGE()` calculates their mean."
+54,3,code_fill,exercise,52,Complete the Formula to total B2 through B10.,=___(B2:B10)|SUM(),,,,`SUM()` adds every numeric value inside the Cell range B2:B10.
+55,3,select_blank,exercise,52,Find the mean of C2:C8 with =___(C2:C8).,`SUM()`|`AVERAGE()`|AutoFill|Flash Fill,1,,,`AVERAGE()` calculates the arithmetic mean of numeric cells in C2:C8.
+56,3,select_blank,exercise,52,"`=AVERAGE(10, ___, 20) = 15` (no blanks):",5|15|25|30,1,grid_sum_avg.png,,"Averaging `10`, `15`, and `20` equals `45 / 3 = 15`."
+57,3,multiple_choice,exercise,52,"B1:B4 hold 5, 10, 15, 10. `=SUM(B1:B4)` returns:",30|10|40|4,2,,,`SUM()` adds all four numbers (5 + 10 + 15 + 10) to return 40.
+58,3,multiple_choice,main,,Which function counts only cells containing numbers?,`COUNTA`|`MIN()`|`MAX()`|`COUNT()`,3,grid_count_counta.png,,`COUNT()` counts numeric cells; COUNTA counts all non-empty cells; `MIN()` and `MAX()` find extremes.
+59,3,true_false,preview,58,`COUNT()` counts numbers while COUNTA counts non-empty cells.,,true,grid_count_counta.png,,"Yes, `COUNT()` counts numbers only, COUNTA counts any non-empty Cell, `MIN()` finds smallest, `MAX()` finds largest."
+60,3,code_fill,exercise,58,Count all non-empty cells in A2:A20.,=___(A2:A20)|COUNTA,,grid_count_counta.png,,"`COUNT()` ignores text, so COUNTA is needed to count non-empty text cells."
+61,3,code_fill,exercise,58,Find the highest score in C2:C20.,=___(C2:C20)|MAX(),,,,`MAX()` returns the largest numeric value in a Cell range.
+62,3,select_blank,exercise,58,Find lowest price in D2:D50 with =___(D2:D50).,`MAX()`|`MIN()`|`COUNT()`|`SUM()`,1,,,`MIN()` returns the smallest numeric value in a Cell range.
+63,3,match_pairs,exercise,58,Match each function to what it returns.,COUNT()↔Tally numeric cells|COUNTA↔Non-empty cells|MIN()↔Smallest number|MAX()↔Largest number,,grid_count_counta.png,,`COUNT()` vs COUNTA differ on text; `MIN()` vs `MAX()` find the two extremes.
+64,3,multiple_choice,exercise,58,"A1:A4 has 5, 'N/A', 10, blank. `=COUNT(A1:A4)` returns:",3|2|4|15,1,grid_count_counta.png,,"Only 5 and 10 are numbers, so `COUNT()` returns 2."
+65,3,select_blank,exercise,58,"For 5, 'N/A', 10, blank: =COUNTA(A1:A4) returns ___.",2|4|3|1,2,,,"COUNTA counts every non-empty Cell (5, 'N/A', and 10), ignoring only the blank."
+66,3,select_blank,exercise,58,"`=MIN(12, ___, 19) = 4`:",10|15|4|20,2,,,"With `4` as the missing input, `MIN()` returns the smallest value `4`."
+67,3,multiple_choice,exercise,58,"A1:A3 hold 12, 4, 19. `=MAX(A1:A3)` returns:",19|12|4|35,0,,,`MAX()` picks 19 because it is the largest number in A1:A3.
+68,3,multiple_choice,main,,What does Paste Values keep when pasting a Formula?,Live Formula|Calculated result|Relative reference|AutoSum,1,,,Paste Values strips the Formula and writes the static result into the destination Cell.
+69,3,true_false,preview,68,Paste Values freezes Formula results into static numbers.,,true,,,"Yes, Paste Values removes the live Formula and keeps only the calculated value."
+70,3,select_blank,exercise,68,Use ___ before deleting source cells a Formula uses.,AutoFill|Flash Fill|Paste Values|AutoSum,2,,,Freezing results with Paste Values prevents broken references when source cells are deleted.
+71,3,multiple_choice,exercise,68,"After Paste Values, what appears in the Formula Bar?",Equals sign|Cell range|Name Box|Static number,3,,,"Because the Formula was replaced, the Formula Bar now shows only the plain value."
+72,3,multiple_choice,main,,Which Formula locks B1 while summing each row?,"`=SUM(B1,A2)`|`=SUM($B$1,A2)`|`=COUNT(B1,A2)`|`=MIN(A2:B1)`",1,,,"$B$1 is an Absolute reference that stays locked, while A2 is a Relative reference."
+73,3,true_false,preview,72,Reviewing references and aggregations locks in Excel Foundations.,,true,,,"Yes, this checkpoint mixes Relative/Absolute references with `SUM()` and `COUNT()`."
+74,3,match_pairs,exercise,72,Match each foundational concept to its example.,Relative reference↔A2|Absolute reference↔$B$1|SUM()↔Total numbers|COUNT()↔Count numbers,,,,References control copying behavior; `SUM()` totals and `COUNT()` tallies numeric cells.
+75,3,select_blank,exercise,72,Freeze =SUM(A1:A5) into a plain number using ___.,AutoSum|AutoFill|Paste Values|Flash Fill,2,,,Paste Values converts any live Formula result into a static value.
+76,3,code_fill,exercise,72,Multiply A2 by locked tax cell $C$1.,=A2*___|$C$1,,,,Locking $C$1 as an Absolute reference keeps the tax rate fixed when copied.
+251,3,multiple_choice,exercise,58,"B1:B3 hold 'Ann', 'Raj', blank. `=COUNTA(B1:B3)` returns:",0|2|3|1,1,,,`COUNTA()` counts the two names and skips the truly blank cell.
+266,14,multiple_choice,main,,Which tool sorts by two columns?,AutoSum|Flash Fill|Custom Sort|Name Box,2,,,"Custom Sort adds sort levels. AutoSum totals, Flash Fill reshapes text and the Name Box shows addresses."
+267,14,true_false,preview,266,Custom Sort can order rows by several columns.,,true,,,"Yes, add one level per column in Custom Sort."
+268,14,select_blank,exercise,266,"___ sorts by city, then by amount.",Custom Sort|AutoFill|Paste Values|AutoSum,0,,,"Custom Sort applies the first level, then the second within each city."
+269,14,multiple_choice,exercise,266,"Before Custom Sort, select what?",One column|One cell|Blank row|Nothing useful,1,,,Click one cell in the data so whole rows move together. Selecting one column alone can mix up records.
+270,14,match_pairs,exercise,266,Match each sort order to its result.,A to Z↔Apple first|Z to A↔Zebra first|Smallest first↔2 before 9,,,,Each order decides which value leads.
+271,14,multiple_choice,main,,What keeps headings visible while scrolling?,AutoSum|Paste Values|Flash Fill|Freeze Panes,3,,,"Freeze Panes locks rows or columns. AutoSum totals, Flash Fill reshapes text and Paste Values fixes results."
+272,14,true_false,preview,271,Freeze Panes keeps headings on screen while scrolling.,,true,,,"Yes, the frozen rows stay while the rest scrolls."
+273,14,select_blank,exercise,271,"To lock row 1, use ___.",Custom Sort|Freeze Panes|AutoFill|Flash Fill,1,,,Freeze Panes has a Freeze Top Row choice on the View tab.
+274,14,multiple_choice,exercise,271,Which tab holds Freeze Panes?,Insert|Data|View|Formulas,2,,,"It sits on the View tab, not Data, Insert or Formulas."
+275,14,multiple_choice,main,,Which reads B2 from the Sales tab?,=Sales-B2|=Sales.B2|=Sales:B2|=Sales!B2,3,,,"A Sheet reference uses `!` after the tab name; names with spaces need single quotes. A dot, colon or minus fails."
+276,14,true_false,preview,275,A Sheet reference uses `!` after the tab name.,,true,,,"Yes, as in =Sales!B2."
+277,14,code_fill,exercise,275,Read cell C3 on tab Costs.,=Costs___C3|!,,,,The `!` separates the tab name from the cell.
+278,14,select_blank,exercise,275,A tab named Q1 Data needs ___ quotes.,no|double|single|curly,2,,,Names with spaces take single quotes: ='Q1 Data'!A1.
+279,14,multiple_choice,main,,What repeats headings on every page?,Custom Sort|Print Area|Freeze Panes|Print Titles,3,,,"Print Titles repeats rows. Print Area limits cells, Freeze Panes affects the screen and Custom Sort reorders."
+280,14,true_false,preview,279,Print Titles repeats chosen rows on each page.,,true,,,"Yes, set Rows to repeat at top."
+281,14,select_blank,exercise,279,"To print only A1:D20, set ___.",Print Titles|Print Area|Freeze Panes|Custom Sort,1,,,Print Area limits printing to the cells you choose.
+282,14,multiple_choice,exercise,279,Which shortcut previews your Print Area?,Ctrl+E|Ctrl+T|Ctrl+P|Alt+=,2,,,"Ctrl+P opens the preview. Ctrl+T makes a table, Ctrl+E fills and Alt+= sums."
+283,14,match_pairs,exercise,279,Match each setting to its effect.,Print Area↔Limits cells|Print Titles↔Repeats headings|Freeze Panes↔Screen only,,,,Two settings shape paper; freezing only affects scrolling.
+284,14,select_blank,exercise,279,Headings repeat on paper with ___.,Print Titles|Print Area|Freeze Panes|AutoSum,0,,,Freeze Panes does not change printed pages; Print Titles does.
+285,15,multiple_choice,main,,Which error means dividing by zero?,#NAME?|#DIV/0!|#N/A|#####,1,,,"#DIV/0! is a zero divisor. #NAME? is unknown text, like a misspelled function. #N/A is a missing match, ##### a narrow column."
+286,15,true_false,preview,285,#NAME? often means a misspelled function.,,true,,,"Yes, `=SUMM(A1)` gives #NAME?."
+287,15,multiple_choice,exercise,285,`=10/0` shows which error?,#####|#NAME?|#N/A|#DIV/0!,3,,,"Dividing by zero gives #DIV/0!, not #NAME?, #N/A or #####."
+288,15,multiple_choice,exercise,285,Typing `=AVRAGE(B1:B4)` gives:,#NAME?|#DIV/0!|#N/A|#####,0,,,"AVRAGE is misspelled, so Excel does not recognize it and shows #NAME?."
+289,15,select_blank,exercise,285,An empty divisor gives ___.,#NAME?|#DIV/0!|#####|#N/A,1,,,A blank cell counts as zero when you divide.
+290,15,match_pairs,exercise,285,Match each error to its cause.,#DIV/0!↔Zero divisor|#NAME?↔Misspelled function,,,,Read the error to find the cause.
+291,15,multiple_choice,main,,Which error follows a deleted cell?,#VALUE!|#DIV/0!|#NAME?|#REF!,3,,,"#REF! means the reference is gone. #VALUE! is a type problem, like adding text. #NAME? is spelling, #DIV/0! zero."
+292,15,true_false,preview,291,#VALUE! can come from adding text.,,true,,,"Yes, plus cannot add a word to a number."
+293,15,multiple_choice,exercise,291,A1 holds 'cat'. `=A1+1` shows:,#REF!|#VALUE!|1|cat1,1,,,"Text plus a number gives #VALUE!, not #REF!, 1 or cat1."
+294,15,select_blank,exercise,291,Deleting a used column causes ___.,#NAME?|#VALUE!|#REF!|#DIV/0!,2,,,"The Formula loses its cell, so it shows #REF!."
+295,15,multiple_choice,exercise,291,Best first fix after #REF!?,Sort data|Add quotes|Widen column|Press Undo,3,,,"Undo brings the deleted cells back. Quotes, width and sorting cannot restore them."
+296,15,match_pairs,exercise,291,Match each error to its cause.,#REF!↔Deleted cell|#VALUE!↔Wrong type,,,,Each points to a different repair.
+297,15,multiple_choice,main,,Which function changes digits actually stored?,`SUM()`|`ROUND()`|`COUNT()`|`MAX()`,1,,,"`ROUND()` changes the stored value, unlike a Number format; negative digits round left of the decimal. `SUM()`, `COUNT()`, `MAX()` don't."
+298,15,true_false,preview,297,"`ROUND()` changes the value, unlike a Number format.",,true,,,"Yes, a format only changes what you see."
+299,15,code_fill,exercise,297,Round A1 to two decimals.,"=___(A1,2)|ROUND",,,,The second argument sets the decimal places.
+300,15,multiple_choice,exercise,297,"`=ROUND(3.14159,2)` returns:",3.14|3.1|3|3.15,0,,,"Two decimals keep 3.14; 3.1, 3 and 3.15 differ."
+301,15,multiple_choice,exercise,297,"`=ROUND(1250,-2)` returns:",1200|1300|1250|12.5,1,,,"A negative number rounds to hundreds, so 1250 becomes 1300."
+302,15,multiple_choice,main,,Which rounds a result from another tab?,"`=SUM(Costs:A1)`|`=ROUND(Costs.A1,2)`|`=ROUND(Costs!A1,2)`|`=ROUND(A1)`",2,,,"`ROUND()` takes digits and a Sheet reference needs `!`, so the dot and colon versions fail."
+303,15,true_false,preview,302,`ROUND()` can round a value from another tab.,,true,,,"Yes, the `!` reference fetches that tab's value for `ROUND()`."
+304,15,match_pairs,exercise,302,Match each tool to its job.,Custom Sort↔Orders rows|Freeze Panes↔Holds headings|ROUND()↔Changes digits,,,,Each solves a different everyday problem.
+305,15,multiple_choice,exercise,302,`=Data!A1/0` shows:,#NAME?|#DIV/0!|#REF!|0,1,,,"The tab reads fine; dividing by zero gives #DIV/0!, not #NAME?, #REF! or 0."
+326,17,multiple_choice,main,,Which gives each part's Percent of total?,=$B$6/B2|=B2*$B$6|=B2/$B$6|=B2-$B$6,2,,,"Divide the part by the locked total. Multiplying, flipping or subtracting gives a different figure."
+327,17,true_false,preview,326,Percent of total is part divided by total.,,true,,,"Yes, dividing a part by the total gives its share."
+328,17,code_fill,exercise,326,Share of B2 in locked total B6.,=B2/___|$B$6,,,,Dollar signs keep the total fixed when copied.
+329,17,select_blank,exercise,326,30 of 120 is ___ Percent of total.,30%|25%|40%|4%,1,,,"30 divided by 120 is 0.25, so 25%, not 30%, 40% or 4%."
+330,17,multiple_choice,main,,Which gives Percentage change from A2?,=B2/A2|=(B2-A2)/B2|=(B2-A2)/A2|=A2-B2,2,,,"Divide the difference by the old value. Dividing by B2, the ratio or subtraction answer other questions."
+331,17,true_false,preview,330,Percentage change is measured against the old value.,,true,,,"Yes, new minus old, divided by old."
+332,17,select_blank,exercise,330,Price 40 to 50: ___ change.,25%|20%|10%|125%,0,,,"The rise of 10 over the old 40 is 25%, not 20%, 10% or 125%."
+333,17,multiple_choice,exercise,330,Price 50 falls to 40. Change?,-25%|-20%|20%|-10%,1,,,"The fall of 10 over the old 50 is -20%, not -25%, 20% or -10%."
+334,17,multiple_choice,main,,Where do you type a Named range?,Print Area|Formula Bar|Name Box|AutoSum,2,,,"Type a Named range, without spaces, in the Name Box; use it as in `=SUM(Sales)`. Print Area, Formula Bar and AutoSum differ."
+335,17,true_false,preview,334,A Named range can be used inside calculations.,,true,,,"Yes, for example `=SUM(Sales)`."
+336,17,code_fill,exercise,334,Total the cells named Costs.,=SUM(___)|Costs,,,,The name stands for its cells.
+337,17,select_blank,exercise,334,A Named range cannot contain ___.,letters|spaces|capitals|underscores,1,,,Use Tax_Rate or TaxRate instead of two separate words.
+338,17,multiple_choice,main,,Which adds 10% to A2?,=A2*0.1|=A2+10|=A2*1.1|=A2/1.1,2,,,"Multiplying by 1.1 adds 10%. Adding 10, 0.1 alone or dividing give other results."
+339,17,true_false,preview,338,This checkpoint revisits percentages and names.,,true,,,"Yes, shares, changes and a Named range."
+340,17,match_pairs,exercise,338,Match each idea to its calculation.,Percent of total↔Part/total|Percentage change↔Difference/old|Named range↔Readable name,,,,Each answers a different question.
+341,17,multiple_choice,exercise,338,`=200*15%` returns:,15|30|215|3000,1,,,"15% of 200 is 30, not 15, 215 or 3000."
+77,4,multiple_choice,main,,"Which function returns one value if true, else another?",`AND()`|`IF()`|`OR()`|`SUM()`,1,grid_if_logic.png,,"`IF()` returns one value if true, else another. `AND()` is TRUE when all tests pass; `OR()` when any passes. `SUM()` adds."
+78,4,true_false,preview,77,"`IF()` returns one value if true, another if false.",,true,grid_if_logic.png,,"Yes, `IF()` tests a condition and picks one of two results."
+79,4,code_fill,exercise,77,"Return 'Pass' if A1>=50, else 'Fail'.","=___(A1>=50,""Pass"",""Fail"")|IF()",,grid_if_logic.png,,"`IF()` takes three parts: logical test, value if true, and value if false."
+80,4,code_fill,exercise,77,Check if BOTH A1>0 and B1>0 are true.,"=___(A1>0,B1>0)|AND()",,,,`AND()` returns TRUE only when every condition inside it evaluates to true.
+81,4,select_blank,exercise,77,"Test if either A1>10 or B1>10: =___(A1>10,B1>10).",`AND()`|`OR()`|`IF()`|`SUM()`,1,,,`OR()` returns TRUE if at least one condition inside it is true.
+82,4,multiple_choice,exercise,77,"A1 is 70. `=IF(A1>=60,""Pass"",""Fail"")` returns:",Fail|TRUE|Pass|60,2,grid_if_logic.png,,"Since 70 >= 60 is true, `IF()` returns the second argument: 'Pass'."
+83,4,multiple_choice,exercise,77,"`A1=5, B1=0. =AND(A1>0,B1>0) returns:`",TRUE|5|0|FALSE,3,,,"Because B1>0 is false, `AND()` returns FALSE since not every condition is true."
+84,4,multiple_choice,exercise,77,"`A1=5, B1=0. =OR(A1>0,B1>0) returns:`",TRUE|FALSE|5|0,0,,,"Because A1>0 is true, `OR()` returns TRUE even though B1>0 is false."
+85,4,multiple_choice,main,,Which function matches one value against exact options?,`IF()`|`AND()`|`SWITCH()`|`OR()`,2,,,"`SWITCH()` matches one value against exact options; `IFS()` checks conditions in order, replacing nested `IF()`. `AND()` and `OR()` combine tests."
+86,4,true_false,preview,85,`IFS()` and `SWITCH()` handle multiple branches without nested IFs.,,true,,,"Yes, `IFS()` checks conditions in order, while `SWITCH()` matches one value against a list."
+87,4,code_fill,exercise,85,Grade A1 using ordered conditions without nested `IF()`.,"=___(A1>=90,""A"",A1>=80,""B"",TRUE,""C"")|IFS()",,,,`IFS()` tests each condition in order and returns the result for the first true one.
+88,4,select_blank,exercise,85,"Map code A1=1 or 2 with =___(A1,1,""Low"",2,""High"").",`IF()`|`IFS()`|`SWITCH()`|`AND()`,2,,,`SWITCH()` checks A1 against 1 and 2 and returns the matching label.
+89,4,multiple_choice,exercise,85,"`A1=85. =IFS(A1>=90,""A"",A1>=80,""B"") returns:`",A|85|B|FALSE,2,,,"A1>=90 is false, so `IFS()` moves to A1>=80 which is true and returns 'B'."
+90,4,multiple_choice,exercise,85,"`A1=2. =SWITCH(A1,1,""Mon"",2,""Tue"") returns:`",Mon|Tue|2|FALSE,1,,,`SWITCH()` matches A1=2 directly to 'Tue'.
+91,4,multiple_choice,main,,Which function catches ONLY #N/A errors?,`IFERROR`|`IF()`|`IFS()`|`IFNA`,3,,,"IFNA catches only #N/A, so other Formula errors stay visible; IFERROR catches all. `IF()` and `IFS()` test conditions."
+92,4,true_false,preview,91,IFERROR and IFNA catch formula errors gracefully.,,true,,,"Yes, IFERROR catches any error, while IFNA catches only #N/A missing-lookup errors."
+93,4,code_fill,exercise,91,Return 0 if A1/B1 produces any error.,"=___(A1/B1,0)|IFERROR",,,,IFERROR wraps a Formula and returns 0 if it errors (like #DIV/0!).
+94,4,select_blank,exercise,91,"Catch only #N/A in A1 with =___(A1,""Missing"").",`IFERROR`|`IFNA`|`IF()`|`OR()`,1,,,IFNA handles #N/A cleanly without hiding unexpected math or reference errors.
+95,4,multiple_choice,exercise,91,"`B1=0. =IFERROR(10/B1,0) returns:`",#DIV/0!|10|0|FALSE,2,,,"10/0 raises #DIV/0!, which IFERROR catches and replaces with 0."
+96,4,multiple_choice,exercise,91,"`B1=0. =IFNA(10/B1,0) returns:`",#DIV/0!|0|10|FALSE,0,,,"IFNA only catches #N/A, so #DIV/0! still appears to alert you."
+97,5,multiple_choice,main,,"Which function removes leading, trailing, and extra spaces?",`LEN()`|`LEFT()`|`TRIM()`|`MID()`,2,,,"`TRIM()` removes extra spaces; `LEN()` counts characters; `LEFT()`, `RIGHT()`, and `MID()` slice text."
+98,5,true_false,preview,97,"`TRIM()` cleans spaces; `LEFT()`, `RIGHT()`, `MID()`, `LEN()` inspect text.",,true,,,"Yes, `TRIM()` strips extra spaces, `LEN()` counts characters, and `LEFT()`/`RIGHT()`/`MID()` slice substrings."
+99,5,code_fill,exercise,97,Strip extra spaces from messy text in A1.,=___(A1)|TRIM(),,,,`TRIM()` leaves single spaces between words and removes leading/trailing spaces.
+100,5,select_blank,exercise,97,Count characters in A1 with =___(A1).,`TRIM()`|`LEN()`|`LEFT()`|`RIGHT()`,1,,,"`LEN()` returns the character length of A1, including spaces."
+101,5,select_blank,exercise,97,"Get first 3 characters of A1: =___(A1,3).",`RIGHT()`|`MID()`|`LEFT()`|`LEN()`,2,,,"`LEFT(A1, 3)` takes 3 characters from the start of A1."
+102,5,select_blank,exercise,97,"Get last 4 digits of A1: =___(A1,4).",`LEFT()`|`MID()`|`TRIM()`|`RIGHT()`,3,,,"`RIGHT(A1, 4)` takes 4 characters from the end of A1."
+103,5,select_blank,exercise,97,"Slice middle text from A1: =___(A1,4,2).",`LEFT()`|`RIGHT()`|`MID()`|`LEN()`,2,,,"`MID(text, start_num, num_chars)` slices from the middle of a string."
+104,5,multiple_choice,exercise,97,A1 is ' Hi '. `=LEN(TRIM(A1))` returns:,6|2|4|0,1,,,"`TRIM(' Hi ')` becomes 'Hi', and `LEN('Hi')` returns 2."
+105,5,multiple_choice,exercise,97,"A1 is 'INV-2026'. `=LEFT(A1,3)` returns:",2026|INV-|INV|-20,2,,,"`LEFT('INV-2026', 3)` returns the first 3 characters: 'INV'."
+106,5,select_blank,exercise,97,"`=RIGHT(___, 4) = ""2026""`:","""INV-2026""|""INV-2025""|""2026-INV""|""INV-2024""",0,,,"Only `""INV-2026""` ends with the 4 characters `""2026""`."
+107,5,multiple_choice,exercise,97,"A1 is 'AB-99-CD'. `=MID(A1,4,2)` returns:",AB|CD|99|-9,2,,,Starting at character 4 ('9') and taking 2 characters returns '99'.
+108,5,match_pairs,exercise,97,Match each text function on 'Excel 101'.,"LEFT(A1,5)↔Excel|RIGHT(A1,3)↔101|LEN(A1)↔9|MID(A1,7,3)↔101",,,,"`LEFT()` starts at the front, `RIGHT()` at the end, `MID()` anywhere, and `LEN()` counts all characters."
+109,5,multiple_choice,main,,Which function joins cells using a chosen delimiter?,CONCAT|TEXTJOIN|TEXTBEFORE|TEXTAFTER,1,,,TEXTJOIN adds a delimiter and can skip blanks; CONCAT joins directly; TEXTBEFORE and TEXTAFTER return the text before or after one.
+110,5,true_false,preview,109,TEXTJOIN and CONCAT join text; TEXTBEFORE and TEXTAFTER split.,,true,,,"Yes, TEXTJOIN joins with a delimiter, CONCAT joins directly, and TEXTBEFORE/TEXTAFTER split."
+111,5,code_fill,exercise,109,"Join A1:C1 with ', ' skipping blanks.","=___("", "",TRUE,A1:C1)|TEXTJOIN",,,,"`TEXTJOIN(delimiter, ignore_empty, text)` is ideal for building comma-separated strings."
+112,5,select_blank,exercise,109,"Join A1 and B1 directly: =___(A1,B1).",`TEXTJOIN`|`CONCAT`|`TRIM()`|`LEN()`,1,,,CONCAT combines ranges or cells directly with no delimiter.
+113,5,code_fill,exercise,109,Get username before '@' in email A1.,"=___(A1,""@"")|TEXTBEFORE",,,,TEXTBEFORE returns everything appearing before the delimiter '@'.
+114,5,select_blank,exercise,109,"Get domain after '@' in A1: =___(A1,""@"").",`TEXTBEFORE`|`TEXTAFTER`|`CONCAT`|`LEFT()`,1,,,TEXTAFTER returns everything appearing after the delimiter '@'.
+115,5,select_blank,exercise,109,"`=TEXTBEFORE(___, ""@"") = ""ada""`:","""bob@mail.com""|""ada@mail.com""|""mail@ada.com""|""ada.com""",1,,,"Only `""ada@mail.com""` has `""ada""` before the `""@""` delimiter."
+116,5,multiple_choice,exercise,109,"A1 is 'ada@mail.com'. `=TEXTAFTER(A1,""@"")` returns:",ada|@mail.com|ada@|mail.com,3,,,"TEXTAFTER starts right after '@', returning 'mail.com'."
+117,5,multiple_choice,exercise,109,"`A1='A', B1='', C1='C'. =TEXTJOIN(""-"",TRUE,A1:C1) returns:`",A--C|A-C|AC|-A-C,1,,,"With ignore_empty=TRUE, TEXTJOIN skips blank B1 and returns 'A-C'."
+118,5,multiple_choice,exercise,109,"`A1='A', B1='B'. =CONCAT(A1,B1) returns:`",A-B|AB|A B|B A,1,,,"CONCAT joins 'A' and 'B' directly with no separator, returning 'AB'."
+119,5,multiple_choice,main,,Which function returns the last day of a month?,`EDATE`|`TODAY()`|`EOMONTH`|`NOW()`,2,,,"EOMONTH gives month-end; EDATE shifts months; `TODAY()` gives today's date, `NOW()` adds time; NETWORKDAYS counts workdays."
+120,5,true_false,preview,119,"Date functions return today, shift months, count workdays.",,true,,,"Yes, `TODAY()`/`NOW()` give current date/time, EDATE/EOMONTH shift months, and NETWORKDAYS counts workdays."
+121,5,code_fill,exercise,119,Insert today's live date with no time.,=___()|TODAY(),,,,`TODAY()` takes no arguments and updates whenever the Workbook recalculates.
+122,5,select_blank,exercise,119,Insert live date and time: =___().,`TODAY()`|`NOW()`|`EDATE`|`EOMONTH`,1,,,`NOW()` returns both the current system date and time.
+123,5,select_blank,exercise,119,"Shift A1 forward 3 months: =___(A1,3).",`TODAY()`|`NOW()`|`EDATE`|`EOMONTH`,2,,,"`EDATE(start_date, months)` shifts a date forward or backward by whole months."
+124,5,select_blank,exercise,119,"Get month-end for A1: =___(A1,0).",`EDATE`|`EOMONTH`|`TODAY()`|`NOW()`,1,,,"`EOMONTH(A1, 0)` returns the final calendar day of A1's own month."
+125,5,select_blank,exercise,119,"Count workdays A1 to B1: =___(A1,B1).",`EDATE`|`EOMONTH`|`NETWORKDAYS`|`TODAY()`,2,,,NETWORKDAYS excludes Saturdays and Sundays (and optional holidays).
+126,5,select_blank,exercise,119,"`=EDATE(""2026-02-10"", ___) = ""2026-04-10""`:",1|2|3|4,1,,,Shifting `2026-02-10` forward by `2` months lands on `2026-04-10`.
+127,5,multiple_choice,exercise,119,"A1 is Feb 10 (non-leap). `=EOMONTH(A1,0)` returns:",Feb 10|Mar 10|Feb 28|Jan 31,2,,,Month offset 0 in EOMONTH returns the last day of Feb: Feb 28.
+128,5,multiple_choice,exercise,119,"Mon to Fri is 5 days. `=NETWORKDAYS(Mon,Sun)` returns:",7|5|6|2,1,,,"NETWORKDAYS skips Saturday and Sunday, returning 5 working days."
+129,5,match_pairs,exercise,119,Match each date function to its purpose.,TODAY()↔Current date|NOW()↔Date and time|EDATE↔Shift by months|NETWORKDAYS↔Count workdays,,,,Each date function handles a specific calendar calculation.
+130,5,multiple_choice,exercise,119,Which two date functions take empty parentheses ()?,"`TODAY()`, `NOW()`|EDATE, EOMONTH|`TODAY()`, EDATE|`NOW()`, NETWORKDAYS",0,,,`TODAY()` and `NOW()` read the system clock and require no arguments.
+252,5,multiple_choice,exercise,97,"`=TRIM(""  Ada  "")` returns:","""Ada""|"" Ada""|""Ada ""|5",0,,,"`TRIM()` strips leading and trailing spaces, returning `""Ada""`."
+253,5,multiple_choice,exercise,119,"On Dec 2, `=TODAY()` returns:","Dec 2|Dec 2,9am|Dec 1|Error",0,,,`TODAY()` returns only the current system date without a time component.
+254,5,multiple_choice,exercise,119,"On Dec 2 at 9am, `=NOW()` returns:","Dec 2|Dec 2,9am|9am only|Dec 3",1,,,`NOW()` returns both the current date and current time together.
+131,6,multiple_choice,main,,Which function adds cells meeting one condition?,`COUNT()`|COUNTIF|SUMIF|AVERAGEIF,2,,,SUMIF adds by one criterion; COUNTIF counts and AVERAGEIF averages by one; `COUNT()` tallies numbers.
+132,6,true_false,preview,131,"SUMIF, COUNTIF, and AVERAGEIF aggregate cells matching one condition.",,true,,,"Yes, SUMIF adds, COUNTIF counts and AVERAGEIF averages only cells passing one condition."
+133,6,code_fill,exercise,131,Count how many cells in A2:A10 equal 'NY'.,"=___(A2:A10,""NY"")|COUNTIF",,,,"`COUNTIF(range, criteria)` counts rows matching 'NY'."
+134,6,select_blank,exercise,131,"Sum B2:B10 if A2:A10='NY': =___(A2:A10,""NY"",B2:B10).",`COUNTIF`|`SUMIF`|`AVERAGEIF`|`IF()`,1,,,SUMIF checks criteria in A2:A10 and sums matching rows from B2:B10.
+135,6,select_blank,exercise,131,"Average D2:D10 if C2:C10='TX': =___(C2:C10,""TX"",D2:D10).",`SUMIF`|`COUNTIF`|`AVERAGEIF`|`AVERAGE()`,2,,,AVERAGEIF checks C2:C10 for 'TX' and averages the matching rows in D2:D10.
+136,6,multiple_choice,exercise,131,"A1:A3='NY','CA','NY'; B1:B3=10,20,30. `=SUMIF(A1:A3,""NY"",B1:B3)` returns:",40|60|20|10,0,,,"Rows 1 and 3 match 'NY', so SUMIF adds 10 + 30 to return 40."
+137,6,select_blank,exercise,131,"A1:A3 hold 5, 15, 25. `=COUNTIF(A1:A3, ___) = 2`:",""">10""|"">20""|"">30""|""<10""",0,,,"Only `"">10""` matches two of the values, `15` and `25`."
+138,6,multiple_choice,exercise,131,"A1:A3='A','B','A'; B1:B3=10,99,20. `=AVERAGEIF(A1:A3,""A"",B1:B3)` returns:",43|30|15|10,2,,,"Rows 1 and 3 match 'A', so AVERAGEIF averages 10 and 20 to return 15."
+139,6,multiple_choice,main,,"In SUMIFS, which argument comes FIRST?",Criteria 1|Sum range|Wildcard|Criteria range,1,,,"SUMIFS puts the sum range first, unlike SUMIF. COUNTIFS counts, AVERAGEIFS averages. Wildcard * matches any text, ? one character."
+140,6,true_false,preview,139,"SUMIFS, COUNTIFS, and AVERAGEIFS test multiple conditions with Wildcards.",,true,grid_sumifs.png,,"Yes, all three check several conditions, and Wildcards (* or ?) match partial text."
+141,6,code_fill,exercise,139,Sum C2:C10 where A2:A10='NY' and B2:B10>50.,"=___(C2:C10,A2:A10,""NY"",B2:B10,"">50"")|SUMIFS",,grid_sumifs.png,,"SUMIFS starts with sum_range C2:C10, followed by each criteria_range and criterion."
+142,6,select_blank,exercise,139,"Count NY rows over 50: =___(A2:A10,""NY"",B2:B10,"">50"").",`SUMIFS`|`COUNTIFS`|`AVERAGEIFS`|`COUNTIF`,1,,,COUNTIFS counts rows where every specified range-criterion pair is true.
+143,6,select_blank,exercise,139,"Average NY over 50: =___(C2:C10,A2:A10,""NY"",B2:B10,"">50"").",`SUMIFS`|`COUNTIFS`|`AVERAGEIFS`|`AVERAGEIF`,2,,,"AVERAGEIFS puts average_range first, then pairs of criteria_range and criterion."
+144,6,select_blank,exercise,139,"Use Wildcard ___ in ""Pro*"" to match trailing text.",?|*|#|!,1,,,Asterisk (*) matches zero or more characters; question mark (?) matches one character.
+145,6,multiple_choice,exercise,139,Which Wildcard matches exactly ONE character?,*|%|?|&,2,,,"In Excel criteria, ? is a Wildcard matching any single character."
+146,6,multiple_choice,exercise,139,"Wildcard: A1:A3 hold Pro1, Lite, Pro2. `=COUNTIF(A1:A3,""Pro*"")` returns:",1|3|0|2,3,,,"Wildcard * matches 'Pro1' and 'Pro2', so COUNTIF returns 2."
+147,6,multiple_choice,exercise,139,Sum Sales where Region='East' with Year=2026 using:,SUMIF|COUNTIFS|SUMIFS|AVERAGEIFS,2,grid_sumifs.png,,Two conditions ('East' and 2026) require SUMIFS.
+148,6,match_pairs,exercise,139,Match each item to its role.,SUMIFS↔Sum range first|COUNTIFS↔No sum range|AVERAGEIFS↔Average range first|Wildcard↔Matches partial text,,,,SUMIFS/AVERAGEIFS put the target range first; Wildcards enable partial text matching.
+255,6,multiple_choice,exercise,139,"`=SUMIFS(C1:C3,A1:A3,""NY"",B1:B3,"">50"")` returns:",300|200|150|450,1,grid_sumifs.png,,"Only the first NY row (`80 > 50`) passes both criteria, so `SUMIFS` returns `200`."
+256,6,multiple_choice,exercise,139,"`=COUNTIFS(A1:A3,""NY"",B1:B3,"">50"")` returns:",2|3|1|0,2,grid_sumifs.png,,"Only one row is both `""NY""` and `>50`, so `COUNTIFS` returns `1`."
+257,6,multiple_choice,exercise,139,"`=AVERAGEIFS(C1:C3,A1:A3,""NY"",B1:B3,"">20"")` returns:",300|100|150|200,2,grid_sumifs.png,,"Both NY rows (80 and 30) exceed 20, so `AVERAGEIFS` averages 200 and 100 to return `150`."
+149,7,multiple_choice,main,,Which column must VLOOKUP search inside a table?,Rightmost|Leftmost|Any column|Middle,1,,,"VLOOKUP searches the leftmost column and uses a column number, which inserted columns break. FALSE means exact match. HLOOKUP searches the top row."
+150,7,true_false,preview,149,VLOOKUP searches leftmost column and breaks on inserts.,,true,,,"Yes, VLOOKUP searches down the leftmost column; HLOOKUP searches across the top row."
+151,7,code_fill,exercise,149,"Look up E1 in A2:C10, return col 3.","=___(E1,A2:C10,3,FALSE)|VLOOKUP",,,,"`VLOOKUP(value, table, col_index, FALSE)` uses FALSE for an exact match."
+152,7,select_blank,exercise,149,"Horizontal lookup across top row: =___(E1,A1:D4,2,FALSE).",`VLOOKUP`|`HLOOKUP`|`SUMIF`|`COUNTIF`,1,,,HLOOKUP searches horizontally across the top row and returns from row 2.
+153,7,multiple_choice,exercise,149,Why does inserting a column break VLOOKUP?,Hardcoded number|Wrong row|Missing =|Too slow,0,,,"VLOOKUP relies on a hardcoded column number (like 3), which shifts if columns are inserted."
+154,7,multiple_choice,exercise,149,"In VLOOKUP, what does FALSE as last argument mean?",Exact match|Left lookup|Row count|Error check,0,,,Always pass FALSE (or 0) in VLOOKUP for an exact match; TRUE assumes sorted data.
+155,7,multiple_choice,main,,What does `MATCH()` return when it finds an item?,Cell value|Numeric position|Workbook name|Error text,1,,,"`MATCH()` returns a numeric position (like 4), which `INDEX()` uses to return the cell value."
+156,7,true_false,preview,155,`INDEX()` and `MATCH()` pair to look up any column.,,true,,,"Yes, `MATCH()` finds a row/column position, and `INDEX()` fetches the value at that position."
+157,7,code_fill,exercise,155,Find exact position of E1 inside A2:A10.,"=___(E1,A2:A10,0)|MATCH()",,,,"`MATCH(lookup_value, lookup_array, 0)` uses 0 for exact match and returns a row number."
+158,7,select_blank,exercise,155,"Fetch item 3 from B2:B10: =___(B2:B10,3).",`MATCH()`|`INDEX()`|`VLOOKUP`|`HLOOKUP`,1,,,"`INDEX(array, row_num)` returns the 3rd item inside B2:B10."
+159,7,multiple_choice,exercise,155,Why did analysts prefer `INDEX()`/`MATCH()` over VLOOKUP?,Looks left|Faster typing|Shorter name|Auto-sorts,0,,,`INDEX()`/`MATCH()` can look left or right and does not break when columns are inserted.
+160,7,multiple_choice,exercise,155,"A1:A3='Cat','Dog','Bird'. `=MATCH(""Dog"",A1:A3,0)` returns:",Dog|1|2|3,2,,,"'Dog' sits in the 2nd position of A1:A3, so `MATCH()` returns 2."
+258,7,multiple_choice,exercise,149,"A1:B2=(1,Ada),(2,Bob). `=VLOOKUP(2,A1:B2,2,FALSE)` returns:",1|Ada|Bob|#N/A,2,,,"`VLOOKUP` finds `2` in leftmost column A and returns column 2: `""Bob""`."
+259,7,multiple_choice,exercise,149,"A1:B2=(Jan,Feb)/(10,20). `=HLOOKUP(""Feb"",A1:B2,2,FALSE)` returns:",10|Feb|20|Jan,2,,,"`HLOOKUP` finds `""Feb""` in top row 1 and returns row 2: `20`."
+260,7,select_blank,exercise,155,"`=INDEX({""Pen"",""Book"",""Bag""}, ___) = ""Book""`:",1|2|3|4,1,,,"`""Book""` sits at position `2` inside `{""Pen"",""Book"",""Bag""}`."
+161,8,multiple_choice,main,,What is XLOOKUP's default match behavior?,Approximate|Exact match|Wildcard|Sorted only,1,grid_xlookup.png,,"XLOOKUP defaults to exact match, searches any direction, survives inserted columns, and replaces VLOOKUP and `INDEX()`. Fourth argument: fallback."
+162,8,true_false,preview,161,XLOOKUP searches any direction with a built-in fallback.,,true,grid_xlookup.png,,"Yes, XLOOKUP replaces VLOOKUP and `INDEX()`/`MATCH()` with exact match by default."
+163,8,code_fill,exercise,161,Look up E1 in A2:A10 and return from B2:B10.,"=___(E1,A2:A10,B2:B10)|XLOOKUP",,grid_xlookup.png,,"XLOOKUP takes lookup_value, lookup_array, and return_array separately."
+164,8,select_blank,exercise,161,"Fallback 'None' in XLOOKUP: =XLOOKUP(E1,A2:A10,B2:B10,___).","""None""|TRUE|FALSE|0",0,,,XLOOKUP's 4th argument handles missing values without wrapping in IFERROR.
+165,8,multiple_choice,exercise,161,Can XLOOKUP return a column to the left?,Yes|No|Only numbers|Only dates,0,,,"Because lookup_array and return_array are separate ranges, XLOOKUP works in any direction."
+166,8,multiple_choice,exercise,161,Can XLOOKUP replace `INDEX()` with `MATCH()`?,Yes|No|Only dates|Only text,0,,,"Yes, one XLOOKUP does the job of both functions; it is not limited to dates or text."
+167,8,multiple_choice,main,,Which lookup handles missing IDs without wrapping in IFERROR?,`VLOOKUP`|`HLOOKUP`|`XLOOKUP`|`INDEX()`,2,,,"XLOOKUP has a built-in if_not_found argument, whereas VLOOKUP and `INDEX()` need IFERROR or IFNA."
+168,8,true_false,preview,167,"Reviewing IFERROR, SUMIFS, XLOOKUP, and `INDEX()` reinforces core formulas.",,true,,,"Yes, this checkpoint combines conditional sums, error handling, and modern lookups."
+169,8,match_pairs,exercise,167,Match each function to its signature strength.,XLOOKUP↔Built-in fallback|SUMIFS↔Multiple criteria|IFERROR↔Catches all errors|INDEX()↔Fetch by position,,,,Each function solves a distinct analytical pattern cleanly.
+170,8,code_fill,exercise,167,Sum D2:D10 where A2:A10='West' and B2:B10>100.,"=___(D2:D10,A2:A10,""West"",B2:B10,"">100"")|SUMIFS",,,,SUMIFS puts sum_range first followed by each criteria range and condition.
+171,8,code_fill,exercise,167,Look up G1 in B2:B9 and return A2:A9.,"=___(G1,B2:B9,A2:A9)|XLOOKUP",,,,XLOOKUP easily looks to the left (returning column A from a match in column B).
+261,8,multiple_choice,exercise,161,"IDs=(101,102), Names=(Ada,Bob). `=XLOOKUP(102,A:A,B:B)` returns:",Ada|102|Bob|#N/A,2,grid_xlookup.png,,"`XLOOKUP` finds `102` in `A:A` and returns `""Bob""` from `B:B`."
+172,9,multiple_choice,main,,Which error means a spill is blocked?,#DIV/0!|#SPILL!|#N/A|#VALUE!,1,,,Dynamic array results spill into neighboring cells; #SPILL! means blocked. `FILTER()` keeps matching rows; its third argument covers no matches.
+173,9,true_false,preview,172,Dynamic array formulas spill results into neighboring cells.,,true,grid_spill.png,,"Yes, a Dynamic array spills automatically, and `FILTER()` extracts matching rows."
+174,9,code_fill,exercise,172,Extract rows from A2:C10 where C2:C10>100.,"=___(A2:C10,C2:C10>100)|FILTER()",,,,"`FILTER(array, include)` spills every row where the condition is true."
+175,9,select_blank,exercise,172,"Fallback 'Empty' in FILTER(): =FILTER(A2:C10,C2:C10>100,___).","""Empty""|TRUE|FALSE|0",0,,,`FILTER()`'s 3rd argument (if_empty) prevents #CALC! when nothing matches.
+176,9,multiple_choice,exercise,172,Where do you edit a spilled Dynamic array formula?,Bottom cell|Any cell|Top-left cell|Name Box,2,grid_dynamic_array.png,,Only the top-left cell holds the real Formula; the other spilled cells show its results.
+177,9,multiple_choice,exercise,172,How do you fix a #SPILL! error?,Clear blockers|Add IFERROR|Use `TRIM()`|Press F4,0,,,Clearing values or merged cells blocking the spill range lets the Dynamic array expand.
+178,9,multiple_choice,main,,Which function extracts distinct values as a Dynamic array?,`FILTER()`|`SORT()`|`UNIQUE()`|`SORTBY`,2,,,"`UNIQUE()` spills distinct items; `SORT()` orders by column, SORTBY by another range; -1 means descending. `FILTER()` keeps matches."
+179,9,true_false,preview,178,"`SORT()`, SORTBY, and `UNIQUE()` order and deduplicate spilled lists.",,true,,,"Yes, `SORT()` orders by column index, SORTBY orders by another range, and `UNIQUE()` deduplicates."
+180,9,code_fill,exercise,178,Get distinct regions from A2:A50.,=___(A2:A50)|UNIQUE(),,,,`UNIQUE(A2:A50)` returns each distinct region once.
+181,9,select_blank,exercise,178,"Sort A2:B20 col 2 descending: =___(A2:B20,2,-1).",`FILTER()`|`UNIQUE()`|`SORT()`|`SORTBY`,2,,,"`SORT(array, sort_index, -1)` sorts by column 2 from highest to lowest."
+182,9,select_blank,exercise,178,"Sort A2:A20 using B2:B20: =___(A2:A20,B2:B20,-1).",`SORT()`|`SORTBY`|`FILTER()`|`UNIQUE()`,1,,,SORTBY lets you sort one range using values in another range without including it.
+183,9,multiple_choice,exercise,178,Which Formula produces an A-Z list of distinct cities?,`=SORT(UNIQUE(A2:A50))`|`=FILTER(A2:A50)`|`=TRIM(A2:A50)`|`=COUNTIF(A2:A50)`,0,,,"Nesting `UNIQUE()` inside `SORT()` gives a clean, alphabetized, deduplicated dropdown source."
+184,9,multiple_choice,exercise,178,What does sort_order -1 mean in `SORT()`?,Ascending|Descending|Unsorted|Exact,1,,,1 sorts ascending (A-Z / smallest-largest); -1 sorts descending (Z-A / largest-smallest).
+185,9,match_pairs,exercise,178,Match each Dynamic array function to its job.,FILTER()↔Keep matching rows|SORT()↔Order by column|SORTBY↔Order by another range|UNIQUE()↔Deduplicate list,,,,"These four functions combine cleanly to build live, formula-driven summaries."
+262,9,multiple_choice,exercise,172,"Items=(Pen,40),(Bag,120). `=FILTER(A1:A2,B1:B2>50)` returns:",Pen|Bag|120|50,1,grid_dynamic_array.png,,"Only `Bag` has `120 > 50`, so `FILTER()` spills `""Bag""`."
+263,9,select_blank,exercise,178,`=SORT({30;10;___}) = {10;20;30}`:,5|20|35|40,1,,,Only `20` produces the sorted array `{10;20;30}`.
+264,9,multiple_choice,exercise,178,"Names=(Pen,Bag), Sales=(40,120). `=SORTBY(A:A,B:B,-1)` puts first:",Pen|Bag|120|40,1,,,"`SORTBY` orders names by `Sales` descending (`-1`), placing `""Bag""` (`120`) first."
+265,9,multiple_choice,exercise,178,"`=UNIQUE({""NY"";""CA"";""NY""})` returns how many items?",3|1|2|0,2,,,"`UNIQUE()` removes the duplicate `""NY""` and spills 2 distinct values: `""NY""` and `""CA""`."
+186,10,multiple_choice,main,,Which shortcut converts a range into an Excel Table?,Ctrl+E|Ctrl+T|Alt+=|Ctrl+S,1,excel_table.png,,Pressing Ctrl+T creates an Excel Table that auto-expands and supports Structured references.
+187,10,true_false,preview,186,Ctrl+T turns a range into an auto-expanding Excel Table.,,true,excel_table.png,,"Yes, an Excel Table auto-expands formulas and uses readable Structured references."
+188,10,select_blank,exercise,186,Sales[Total] is an example of a ___.,Structured reference|Relative reference|Mixed reference|Name Box,0,,,Structured references use Table[Column] names instead of coordinates like D2:D50.
+189,10,multiple_choice,exercise,186,Adding a row below an Excel Table causes:,Formulas break|Table ignores|Auto-expands|Creates error,2,excel_table.png,,An Excel Table automatically expands to include new rows and copies formulas down.
+190,10,match_pairs,exercise,186,Match each Table feature to its benefit.,Ctrl+T↔Create Excel Table|Sales[Amount]↔Structured reference|Auto-expand↔New rows included,,excel_table.png,,Tables keep formulas and downstream charts/pivots synced as data grows.
+191,10,multiple_choice,exercise,186,Why prefer Structured reference Sales[Qty] over B2:B1000?,Self-documenting|Shorter file|Runs faster|Hides errors,0,,,Structured references read clearly and grow automatically with the Excel Table.
+192,10,multiple_choice,main,,Which shortcut toggles AutoFilter arrows on headers?,Ctrl+T|Ctrl+Shift+L|Ctrl+E|Alt+=,1,excel_table.png,,"Ctrl+Shift+L toggles AutoFilter, which hides rows. Remove Duplicates deletes repeats, unlike `UNIQUE()`. Text to Columns overwrites by default; Flash Fill doesn't."
+193,10,true_false,preview,192,"AutoFilter, Remove Duplicates, Text to Columns clean data.",,true,excel_table.png,,"Yes, AutoFilter hides rows, Remove Duplicates deletes repeats, and Text to Columns splits text."
+194,10,select_blank,exercise,192,Use ___ to permanently delete repeated rows in place.,AutoFilter|`UNIQUE()`|Remove Duplicates|Flash Fill,2,,,"Unlike `UNIQUE()` (which spills a copy), Remove Duplicates deletes duplicate rows permanently."
+195,10,select_blank,exercise,192,Text to Columns turns one column into ___.,Several columns|One total|A chart|Fewer rows,0,,,"Text to Columns splits one column into several, by delimiter or fixed width."
+196,10,match_pairs,exercise,192,Match each cleaning tool to its effect.,AutoFilter↔Hide non-matching rows|Remove Duplicates↔Delete repeat rows|Text to Columns↔Split delimited column,,,,Each built-in tool solves a common messy-data cleanup task.
+197,10,multiple_choice,exercise,192,Does AutoFilter delete hidden rows from the Worksheet?,Yes|No|Only blanks|Only numbers,1,,,AutoFilter only hides non-matching rows from view without deleting them.
+198,10,multiple_choice,exercise,192,Need a non-destructive distinct list? Use:,`UNIQUE()`|Remove Duplicates|Flash Fill|AutoFilter,0,,,`UNIQUE()` creates a live spilled list while leaving your original source data untouched.
+199,10,multiple_choice,exercise,192,Need a non-destructive split of First Last?,Flash Fill|AutoFilter|Remove Duplicates|`SUM()`,0,,,"Flash Fill splits text non-destructively, whereas Text to Columns overwrites columns."
+200,10,multiple_choice,main,,Which feature creates an in-cell dropdown list?,AutoFilter|Data Validation|Conditional Formatting|Flash Fill,1,,,Data Validation restricts input (like dropdown lists); Conditional Formatting styles cells by rules.
+201,10,true_false,preview,200,Conditional Formatting highlights cells while Data Validation restricts input.,,true,,,"Yes, Conditional Formatting styles cells dynamically, and Data Validation creates dropdowns."
+202,10,select_blank,exercise,200,Highlight negative numbers red automatically using ___.,Data Validation|AutoFilter|Conditional Formatting|Paste Values,2,excel_cond_fmt.png,,"Conditional Formatting applies colors, bars, or icons dynamically based on cell values."
+203,10,multiple_choice,exercise,200,Which rule prevents typos in a Status column?,Data Validation|Conditional Formatting|AutoFill|Flash Fill,0,,,Data Validation with a List rule forces users to pick from valid choices.
+204,10,match_pairs,exercise,200,Match each feature to what it controls.,Conditional Formatting↔Colors and icons|Data Validation↔Allowed cell inputs|AutoFilter↔Visible rows,,excel_cond_fmt.png,,Formatting changes appearance; Validation guards data entry.
+205,10,multiple_choice,exercise,200,Can Conditional Formatting use a custom Formula like =$C2>100?,Yes|No|Only `SUM()`|Only dates,0,,,Custom formulas in Conditional Formatting let you highlight entire rows based on one cell.
+306,16,multiple_choice,main,,Which chart shows a monthly trend?,Name Box|Print Area|Line chart|Excel Table,2,,,"Insert-tab charts: a Line chart shows change over time; a Column chart compares groups. Print Area, Name Box and Excel Table aren't charts."
+307,16,true_false,preview,306,A Column chart compares values across groups.,,true,,,"Yes, bar heights make groups easy to compare."
+308,16,multiple_choice,exercise,306,Chart to compare five shops' sales?,Column chart|Line chart|Excel Table|AutoFilter,0,,,A Column chart suits separate groups. A line implies order; a table and AutoFilter only organize rows.
+309,16,select_blank,exercise,306,Show twelve months of change using a ___.,Column chart|Line chart|Excel Table|AutoFilter,1,,,A Line chart connects points in time order.
+310,16,multiple_choice,exercise,306,Which tab inserts a Column chart?,Review|View|Insert|Data,2,,,"Charts live on the Insert tab, not View, Review or Data."
+311,16,match_pairs,exercise,306,Match each chart to its use.,Column chart↔Compare groups|Line chart↔Show trend,,,,Pick by the question you ask.
+312,16,multiple_choice,main,,Which chart shows shares of one total?,Pie chart|Line chart|Column chart|Excel Table,0,,,"A Pie chart splits one whole and suits few slices. Line charts show trends, columns compare and a table lists."
+313,16,true_false,preview,312,A Pie chart works best with few slices.,,true,,,"Yes, many thin slices are hard to compare."
+314,16,select_blank,exercise,312,Budget shares of one total suit a ___.,Excel Table|Line chart|Pie chart|AutoFilter,2,,,A Pie chart shows each share of the whole.
+315,16,multiple_choice,exercise,312,Twenty categories: avoid which chart?,Line chart|Column chart|Excel Table|Pie chart,3,,,Twenty slices are unreadable. Columns or a table handle many categories better than a line.
+316,16,multiple_choice,main,,What tells which color means what?,Legend|Axis title|Name Box|Formula Bar,0,,,The Legend names each series. An Axis title names a scale; the other two belong to cells.
+317,16,true_false,preview,316,An Axis title says what an axis measures.,,true,,,"Yes, for example Sales in dollars."
+318,16,select_blank,exercise,316,Two lines on one chart need a ___.,Print Area|Name Box|Legend|Wildcard,2,,,The Legend tells the lines apart.
+319,16,select_blank,exercise,316,Label the money scale with an ___.,AutoFilter|Excel Table|Name Box|Axis title,3,,,An Axis title states the unit being measured.
+320,16,match_pairs,exercise,316,Match each chart part to its job.,Legend↔Names series|Axis title↔Names scale|Chart title↔Names topic,,,,Clear labels let a chart stand alone.
+321,16,multiple_choice,exercise,316,A one-series chart rarely needs a:,Chart title|Legend|Axis title|Data source,1,,,With one series a Legend adds little; titles still help readers.
+322,16,multiple_choice,main,,Which suits shares of one total?,Line chart|Custom Sort|Pie chart|Print Area,2,,,A Pie chart shows shares. A Line chart shows trends; Custom Sort orders rows and Print Area prints.
+323,16,true_false,preview,322,A Pie chart and a Line chart differ.,,true,,,"Yes, one shows shares and the other shows trends."
+324,16,match_pairs,exercise,322,Match each tool to its job.,Excel Table↔Grows automatically|AutoFilter↔Hides rows|Line chart↔Shows trend|Legend↔Names series,,,,Tables hold data; charts and labels explain it.
+325,16,multiple_choice,exercise,322,Which chart compares four separate shops?,Line chart|Column chart|Pie chart|AutoFilter,1,,,"A Column chart compares groups. Lines suggest order, pies show shares and AutoFilter only hides rows."
+206,11,multiple_choice,main,,"Which tool summarizes 50,000 rows by drag-and-drop?",VLOOKUP|PivotTable|AutoFilter|Flash Fill,1,excel_pivot.png,,"With headers, PivotTables summarize thousands of rows without formulas. Refresh unless Auto Refresh is on. Value Field Settings switches Sum/%; Calculated Fields add ratios."
+207,11,true_false,preview,206,PivotTables summarize thousands of rows without writing formulas.,,true,excel_pivot.png,,"Yes, a PivotTable groups and totals data for you."
+208,11,select_blank,exercise,206,Switch PivotTable metrics to % of Total via ___.,Field Settings|Calculated Field|Data Validation|AutoSum,0,excel_pivot.png,,Value Field Settings controls Sum/Count/Average and Show Values As (% of Total).
+209,11,select_blank,exercise,206,Add a custom Profit formula inside PivotTables using ___.,Calculated Field|Field Settings|Excel Table|Paste Values,0,,,A Calculated Field computes a new metric directly from summarized PivotTable fields.
+210,11,match_pairs,exercise,206,Match each PivotTable concept to its role.,PivotTable↔Drag-and-drop summary|Value Field Settings↔Switch Sum or %|Calculated Field↔Custom Pivot formula,,excel_pivot.png,,Together these let you reshape and analyze metrics without editing source data.
+211,11,multiple_choice,exercise,206,Source columns need what first?,Clear headers|Blank rows|Merged cells|A chart,0,,,Give each column a unique header; a blank one can cause an error or a vague name like Field2.
+212,11,multiple_choice,exercise,206,"Source edited, totals look old. Fix?",Retype it|Refresh it|Save twice|Sort it,1,,,"Refresh (Alt+F5) pulls in new values. Some newer Excel versions Auto Refresh, but not all do."
+213,11,multiple_choice,exercise,206,Where do you change Sum to Average in PivotTables?,Field Settings|Calculated Field|AutoFilter|Name Box,0,excel_pivot.png,,Value Field Settings lets you switch the aggregation function for any metric.
+214,11,multiple_choice,main,,Which dashboard control filters PivotTables by date ranges?,Slicer|Sparkline|Timeline|AutoFilter,2,,,"Timelines filter dates; Slicers filter categories, even across PivotTables sharing data. PivotCharts plot them; Sparklines sit inside cells."
+215,11,true_false,preview,214,"Slicers, Timelines, PivotCharts, and Sparklines power Excel dashboards.",,true,,,"Yes, Slicers/Timelines filter visually, PivotCharts plot Pivots, and Sparklines fit inside cells."
+216,11,select_blank,exercise,214,A clickable button panel filtering PivotTables is a ___.,Slicer|Timeline|Sparkline|PivotChart,0,,,"Slicers give users clean, one-click filter buttons that can connect multiple PivotTables."
+217,11,select_blank,exercise,214,A tiny chart inside one cell is a ___.,PivotChart|Slicer|Timeline|Sparkline,3,,,Sparklines sit inside worksheet cells next to numbers to show quick visual trends.
+218,11,select_blank,exercise,214,A chart linked to a PivotTable is a ___.,Sparkline|PivotChart|Slicer|Excel Table,1,excel_chart.png,,A PivotChart updates automatically whenever you filter or rearrange its PivotTable.
+219,11,match_pairs,exercise,214,Match each visual tool to its description.,Slicer↔Category filter buttons|Timeline↔Date slider filter|PivotChart↔Chart linked to Pivot|Sparkline↔Tiny in-cell chart,,excel_chart.png,,These four visual elements turn raw PivotTables into interactive dashboards.
+220,11,multiple_choice,exercise,214,PivotTables share data. Can one Slicer filter both?,Yes|No|Only charts|Only dates,0,,,"Yes, Report Connections links one Slicer to several PivotTables built on the same source data."
+221,11,multiple_choice,exercise,214,Which visual lives inside a single grid Cell?,PivotChart|Sparkline|Slicer|Timeline,1,,,Only a Sparkline renders directly inside the background of a single Cell.
+222,11,multiple_choice,exercise,214,Why use a Slicer instead of PivotTable dropdowns?,Clearer status|Faster math|Smaller file|Skips refresh,0,,,"Slicers display active filters visibly on screen, making dashboards intuitive for readers."
+223,11,multiple_choice,exercise,214,Which PivotChart behavior happens when you filter its PivotTable?,Updates live|Deletes data|Turns static|Splits rows,0,excel_chart.png,,A PivotChart stays synced with its PivotTable and redraws immediately on filter changes.
+342,18,multiple_choice,main,,What makes a Cell lock block edits?,Freeze Panes|Custom Sort|Protect Sheet|AutoFilter,2,,,"A Cell lock stays editable until Protect Sheet, on the Review tab, starts. Sorting, freezing and filtering do not block typing."
+343,18,true_false,preview,342,A Cell lock is editable until protection starts.,,true,,,"Yes, the lock waits for Protect Sheet."
+344,18,select_blank,exercise,342,Cells start as a ___ by default.,Cell lock|Named range|Print Area|Cell range,0,,,Every cell has the lock setting on until you clear it.
+345,18,multiple_choice,exercise,342,"Before Protect Sheet, input cells need:",Sorting|Unlocking|Naming|Freezing,1,,,Clear the lock on input cells so people can still type there.
+346,18,select_blank,exercise,342,___ is found on the Review tab.,AutoSum|Custom Sort|Protect Sheet|Freeze Panes,2,,,Protect Sheet sits on the Review tab.
+347,18,match_pairs,exercise,342,Match each item to its role.,Protect Sheet↔Switches protection|Cell lock↔Blocks typing|No lock↔Accepts input,,,,"Unlock inputs first, then protect."
+348,18,multiple_choice,main,,Which finds the input for a target?,Goal Seek|AutoSum|Custom Sort|Flash Fill,0,,,"Goal Seek (Data tab, What-If Analysis) changes one input Cell until a Formula Cell hits a target, like 500 profit."
+349,18,true_false,preview,348,Goal Seek changes one input to reach a target.,,true,,,"Yes, it adjusts a single cell."
+350,18,select_blank,exercise,348,Goal Seek's set cell must hold a ___.,Timeline|Legend|Formula|Slicer,2,,,The target cell must calculate from the input.
+351,18,multiple_choice,exercise,348,Which tab opens Goal Seek?,Review|View|Insert|Data,3,,,"Choose What-If Analysis on the Data tab, not View, Insert or Review."
+352,18,multiple_choice,main,,Needed sales for a profit target?,Goal Seek|Protect Sheet|Remove Duplicates|AutoFilter,0,,,"Goal Seek solves backwards. Protect Sheet guards, Remove Duplicates deletes and AutoFilter hides rows."
+353,18,true_false,preview,352,This checkpoint revisits protection and Goal Seek.,,true,,,"Yes, plus a PivotTable refresher."
+354,18,match_pairs,exercise,352,Match each tool to its job.,Goal Seek↔Finds input|Protect Sheet↔Guards cells|PivotTable↔Summarizes rows,,,,Three different jobs.
+355,18,multiple_choice,exercise,352,Which summarizes rows without a Formula?,Name Box|Goal Seek|Protect Sheet|PivotTable,3,,,"A PivotTable summarizes. Goal Seek solves, protection guards and the Name Box shows addresses."
+224,12,multiple_choice,main,,Which Excel engine automates repeatable imports from CSVs?,Power Query|Flash Fill|AutoFilter|VLOOKUP,0,,,"Power Query records cleaning steps so CSV imports refresh with one click, and can Unpivot wide columns into tall rows."
+225,12,true_false,preview,224,Power Query records repeatable cleaning steps from external files.,,true,,,"Yes, Power Query automates import and cleanup work, and Unpivot turns wide columns into tall rows."
+226,12,select_blank,exercise,224,Turn wide month columns into tall rows with ___.,Unpivot|AutoFill|Flash Fill|Transpose,0,,,Unpivot converts cross-tab column headers into tidy Attribute-Value rows for PivotTables.
+227,12,multiple_choice,exercise,224,Why use Power Query instead of manual copy-paste?,Repeatable refresh|Smaller font|More colors|Skips headers,0,,,Power Query replays your exact transformation steps whenever source files update.
+228,12,match_pairs,exercise,224,Match each Power Query concept to its job.,Power Query↔Repeatable cleanup steps|Unpivot↔Wide columns to rows|Excel Table↔Structured output target,,grid_unpivot.png,,Power Query loads cleaned tables directly into an Excel Table or PivotTable.
+229,12,multiple_choice,exercise,224,Does Power Query modify your original source CSV file?,"Yes|No, read-only|Deletes rows|Renames file",1,,,Power Query reads external files without altering them and outputs clean data into Excel.
+230,12,multiple_choice,main,,Which Power Query action joins tables by a key?,Append Queries|Merge Queries|Unpivot|Remove Duplicates,1,,,Merge Queries joins columns side by side on a key; Append Queries stacks rows vertically.
+231,12,true_false,preview,230,Merge Queries joins side by side; Append stacks rows.,,true,,,"Yes, Merge Queries is like a lookup join, while Append Queries stacks matching tables."
+232,12,select_blank,exercise,230,Stack 12 monthly CSVs with identical columns using ___.,Merge Queries|Append Queries|Unpivot|XLOOKUP,1,,,Append Queries combines multiple tables with matching columns into one tall table.
+233,12,multiple_choice,exercise,230,Merge Queries works most like which Excel formula?,`SUM()`|`XLOOKUP`|`TRIM()`|`COUNT()`,1,,,"Merge Queries matches a key column between two tables, similar to XLOOKUP."
+234,12,match_pairs,exercise,230,Match each Power Query combine mode to its direction.,Merge Queries↔Join side by side|Append Queries↔Stack top to bottom|Unpivot↔Wide to tall rows,,,,Merge widens a table with matched columns; Append lengthens it with stacked rows.
+235,12,multiple_choice,exercise,230,Which action widens a table using a matching ID?,Merge Queries|Append Queries|Unpivot|AutoFilter,0,,,Merge Queries joins matching rows from a second table into new columns.
+236,13,multiple_choice,main,,Which structure helps Copilot in Excel read data best?,Excel Table|Merged cells|Blank rows|PivotChart,0,,,Copilot in Excel drafts formulas and suggests charts. An Excel Table (Ctrl+T) or a clean range with headers works best.
+237,13,true_false,preview,236,Copilot in Excel drafts formulas on Excel Tables.,,true,,,"Yes, Copilot in Excel works on structured Excel Tables to suggest formulas and charts."
+238,13,select_blank,exercise,236,Use ___ to ask plain-English questions about Table trends.,Copilot|Power Query|AutoSum|Flash Fill,0,,,"Copilot in Excel translates natural-language prompts into formulas, highlights, and charts."
+239,13,multiple_choice,exercise,236,Always do what after Copilot writes a Formula?,Verify result|Hide bar|Paste Values|Delete Table,0,,,"AI can misread column intent, so always inspect the generated Formula and verify output."
+240,13,multiple_choice,main,,Which function loads an Excel range inside =PY?,`xl()` function|XLOOKUP|Power Query|Name Box,0,,,"=PY runs Python in Microsoft's cloud; `xl()` loads an Excel range, such as a Table, into Pandas data."
+241,13,true_false,preview,240,Python in Excel runs =PY and `xl()` in cells.,,true,grid_py_excel.png,,"Yes, =PY runs Python and Pandas in the cloud, using `xl()` to read Excel ranges."
+242,13,select_blank,exercise,240,"Load A1:C10 inside =PY: =PY(df = ___(""A1:C10"")).",`xl`|`XLOOKUP`|`SUM()`|`FILTER()`,0,,,The `xl()` function bridges Excel ranges and Tables into Python DataFrames.
+243,13,select_blank,exercise,240,Type ___ to start Python in Excel.,=PY|=SUM|=IF|=XLOOKUP,0,,,Typing =PY switches the Formula Bar into Python mode inside Microsoft Excel.
+244,13,match_pairs,exercise,240,Match each modern Excel tool to its syntax/role.,Python in Excel↔=PY in cells|xl() function↔Read Excel into Python|Copilot in Excel↔AI Table assistant,,grid_py_excel.png,,Modern Excel pairs native Python (=PY + `xl()`) with Copilot AI assistance.
+245,13,multiple_choice,exercise,240,Where does Python in Excel execute your =PY code?,Microsoft cloud|Macro VBA|Formula Bar|Local BIOS,0,,,Python in Excel runs securely in Microsoft cloud containers with Pandas and Matplotlib preloaded.
+246,13,multiple_choice,main,,Best workflow combining 12 monthly CSVs into dashboards?,Power Query|VLOOKUP|Paste Values|AutoFill,0,,,Power Query appends and cleans CSVs repeatably into an Excel Table feeding a PivotTable.
+247,13,true_false,preview,246,"Final checkpoint connects Tables, PivotTables, Power Query, and XLOOKUP.",,true,,,"Yes, modern Excel workflows combine clean Tables, Power Query, XLOOKUP, and PivotTables."
+248,13,match_pairs,exercise,246,Match each modern tool to its primary strength.,Excel Table↔Auto-expanding range|XLOOKUP↔Flexible lookup|PivotTable↔Fast summary|Power Query↔Repeatable cleanup,,,,Combining these four pillars solves nearly every real-world spreadsheet challenge.
+249,13,select_blank,exercise,246,Turn a range into a Table using ___.,Ctrl+T|Ctrl+E|Alt+=|F4,0,,,"Ctrl+T creates an auto-expanding Excel Table; Ctrl+E, Alt+= and F4 do other jobs."
+250,13,code_fill,exercise,246,Look up ID E2 in A2:A50 and return B2:B50.,"=___(E2,A2:A50,B2:B50)|XLOOKUP",,,,XLOOKUP remains the cleanest modern lookup across Tables and dashboards.
+1001,1,multiple_choice,exam,,Which bar shows a Cell's real underlying expression?,Name Box|Formula Bar|Worksheet|Workbook,1,,,"The Formula Bar displays the underlying expression, whereas the cell shows the result."
+1002,1,multiple_choice,exam,,Which shortcut selects down to the last filled row?,Ctrl+Down|Ctrl+E|Ctrl+Shift+Down|Alt+=,2,,,Ctrl+Shift+Arrow extends the selection to the edge of the data block.
+1003,1,true_false,exam,,One Workbook can contain multiple Worksheet tabs.,,true,,,A Workbook is the .xlsx file that holds one or more Worksheet tabs.
+1004,2,multiple_choice,exam,,"Which reference locks column C, not row 4?",C$4|$C4|$C$4|C4,1,,,Placing $ before C only creates a Mixed reference locking column C.
+1005,2,multiple_choice,exam,,Formatting 0.75 as 75% leaves the stored value as:,75|7.5|0.75|0.075,2,,,Number formats only change visual display; the stored number remains 0.75.
+1006,2,multiple_choice,exam,,Which F-key locks or unlocks $A$1?,F1|F4|F9|F12,1,,,"Pressing F4 cycles $A$1 through Relative, Absolute, and Mixed modes."
+1007,3,multiple_choice,exam,,"A1:A4 hold 10, 'Hi', 20, blank. `=COUNT(A1:A4)` returns:",3|2|4|30,1,,,"`COUNT()` counts numeric cells only (10 and 20), ignoring text and blanks."
+1008,3,multiple_choice,exam,,"A1:A4 hold 10, 'Hi', 20, blank. `=COUNTA(A1:A4)` returns:",2|4|3|30,2,,,"COUNTA counts every non-empty cell: 10, 'Hi', and 20."
+1009,3,multiple_choice,exam,,"What does `=AVERAGE(A1:A3)` return for 10, blank, 30?",13.3|40|10|20,3,,,"`AVERAGE()` ignores blank cells, dividing 40 by 2 numeric values to get 20."
+1010,3,true_false,exam,,Paste Values keeps live Formulas intact when pasting.,,false,,,Paste Values replaces Formulas with their static calculated results.
+1043,14,multiple_choice,exam,,Which sorts by two columns?,Flash Fill|AutoSum|Print Area|Custom Sort,3,,,Custom Sort supports several levels.
+1044,14,multiple_choice,exam,,Which keeps headings visible onscreen?,Freeze Panes|Print Titles|Print Area|AutoSum,0,,,Freeze Panes affects scrolling.
+1045,14,multiple_choice,exam,,Which reads A1 from tab Jan?,=Jan.A1|=Jan!A1|=Jan:A1|=Jan/A1,1,,,A tab name is followed by `!`.
+1046,15,multiple_choice,exam,,`=8/0` shows:,#NAME?|#REF!|#DIV/0!|0,2,,,Division by zero is an error.
+1047,15,multiple_choice,exam,,A misspelled function shows:,#N/A|#VALUE!|#REF!|#NAME?,3,,,Excel does not recognize the name.
+1048,15,multiple_choice,exam,,"`=ROUND(7.456,1)` returns:",7.5|7.4|7.46|7,0,,,One decimal place gives 7.5.
+1052,17,multiple_choice,exam,,45 of 180 is:,25%|45%|20%|4%,0,,,45 divided by 180 is 0.25.
+1053,17,multiple_choice,exam,,80 rises to 100. Change?,20%|25%|80%|125%,1,,,20 over the old 80 is 25%.
+1054,17,true_false,exam,,A Named range can replace cell addresses.,,true,,,"Yes, names work inside calculations."
+1011,4,multiple_choice,exam,,"`A1=45. =IF(A1>=50,""Pass"",""Fail"") returns:`",Pass|TRUE|Fail|45,2,,,"Since 45>=50 is false, `IF()` returns the false branch: 'Fail'."
+1012,4,multiple_choice,exam,,Which function returns TRUE only if ALL tests pass?,`OR()`|`AND()`|`IF()`|`IFNA`,1,,,`AND()` requires every condition to be true; `OR()` requires just one.
+1013,4,multiple_choice,exam,,Which function catches ONLY #N/A lookup errors?,`IFERROR`|`IFS()`|`IFNA`|`SWITCH()`,2,,,IFNA catches only #N/A so math errors like #DIV/0! remain visible.
+1014,4,true_false,exam,,`IFS()` evaluates conditions in order until the first TRUE.,,true,,,`IFS()` stops at the first condition that evaluates to true and returns its value.
+1015,5,multiple_choice,exam,,A1 is ' Cat '. `=LEN(TRIM(A1))` returns:,7|3|5|0,1,,,"`TRIM()` removes leading/trailing spaces to leave 'Cat', which has length 3."
+1016,5,multiple_choice,exam,,"A1 is 'bob@acme.com'. `=TEXTAFTER(A1,""@"")` returns:",bob|@acme.com|acme.com|bob@,2,,,TEXTAFTER extracts everything after the '@' delimiter.
+1017,5,multiple_choice,exam,,Which function counts weekdays between two dates?,`EDATE`|`EOMONTH`|`TODAY()`|`NETWORKDAYS`,3,,,NETWORKDAYS counts Monday-Friday workdays and can exclude holidays.
+1018,5,true_false,exam,,TEXTJOIN can ignore empty cells when joining ranges.,,true,,,Setting ignore_empty to TRUE tells TEXTJOIN to skip blank cells.
+1019,6,multiple_choice,exam,,"In SUMIFS, where does the sum_range argument go?",Last|First|Second|Optional,1,,,"SUMIFS places sum_range first, followed by pairs of criteria_range and criterion."
+1020,6,multiple_choice,exam,,Which Wildcard matches zero or more characters?,?|#|*|&,2,,,Asterisk (*) matches any sequence of characters; ? matches one character.
+1021,6,multiple_choice,exam,,"A1:A3=10, 25, 30. `=COUNTIF(A1:A3,"">20"")` returns:",1|2|3|55,1,,,"Only 25 and 30 exceed 20, so COUNTIF returns 2."
+1022,7,multiple_choice,exam,,Which column must VLOOKUP search in its table?,Leftmost|Rightmost|Last|Any,0,,,VLOOKUP can only search the first (leftmost) column of the table.
+1023,7,multiple_choice,exam,,What does `MATCH()` return when it finds a value?,Text|Position|Formula|Error,1,,,`MATCH()` returns the numeric index position of the matched item.
+1024,7,true_false,exam,,`INDEX()` and `MATCH()` can look up left columns.,,true,,,"Because `INDEX()` and `MATCH()` use separate ranges, they work in any direction."
+1025,8,multiple_choice,exam,,What is XLOOKUP's default match mode?,Approximate|Exact match|Wildcard|Sorted,1,,,XLOOKUP defaults to exact match without needing FALSE as a fourth argument.
+1026,8,multiple_choice,exam,,Which XLOOKUP argument handles missing lookup values?,Second|Third|Fourth|First,2,,,The 4th argument (if_not_found) returns a custom fallback when no match exists.
+1027,8,true_false,exam,,XLOOKUP breaks whenever you insert a new column.,,false,,,"Because lookup_array and return_array are separate ranges, inserting columns updates them safely."
+1028,9,multiple_choice,exam,,Which error means cells block a Dynamic array spill?,#N/A|#REF!|#SPILL!|#VALUE!,2,,,#SPILL! indicates non-empty cells are blocking the spilled output range.
+1029,9,multiple_choice,exam,,Which function extracts distinct values automatically?,`FILTER()`|`SORT()`|`UNIQUE()`|`SORTBY`,2,,,`UNIQUE()` spills a deduplicated list of distinct values from a range.
+1030,9,multiple_choice,exam,,"In `SORT()`, what sort_order sorts descending (Z to A)?",1|0|-1|2,2,,,"-1 sorts descending, while 1 sorts ascending."
+1031,10,multiple_choice,exam,,Which shortcut creates an Excel Table?,Ctrl+E|Ctrl+T|Ctrl+B|Alt+=,1,,,Ctrl+T converts a range into an auto-expanding Excel Table.
+1032,10,multiple_choice,exam,,Which tool creates an in-cell dropdown list?,AutoFilter|Data Validation|Remove Duplicates|Flash Fill,1,,,Data Validation with a List rule restricts cell entry to dropdown choices.
+1033,10,true_false,exam,,AutoFilter deletes hidden rows from the Worksheet.,,false,,,AutoFilter only hides non-matching rows temporarily without deleting data.
+1049,16,multiple_choice,exam,,Best chart for a yearly trend?,Pie chart|Line chart|Name Box|Excel Table,1,,,Lines show change over time.
+1050,16,multiple_choice,exam,,Best chart for market shares?,Name Box|Line chart|Pie chart|Excel Table,2,,,A pie shows parts of a whole.
+1051,16,true_false,exam,,A Legend names the series in a chart.,,true,,,"Yes, it links each color to its series."
+1034,11,multiple_choice,exam,,Which visual control filters PivotTables by date ranges?,Slicer|Sparkline|Timeline|AutoFilter,2,,,A Timeline provides an interactive date slider for PivotTables.
+1035,11,multiple_choice,exam,,Which tiny chart sits inside a single worksheet Cell?,PivotChart|Slicer|Sparkline|Timeline,2,,,Sparklines render inline trend charts inside single cells.
+1036,11,true_false,exam,,"Without Auto Refresh, PivotTables need manual Refresh.",,true,,,"It reads a stored copy, the PivotCache, so Refresh brings in the new values."
+1055,18,multiple_choice,exam,,What switches cell locks on?,Print Area|AutoFilter|Freeze Panes|Protect Sheet,3,,,Locks need protection.
+1056,18,multiple_choice,exam,,Which works backwards from a target?,Goal Seek|AutoSum|SORTBY|CONCAT,0,,,Goal Seek finds the input.
+1057,18,true_false,exam,,Goal Seek changes several inputs at once.,,false,,,"No, it changes one cell."
+1037,12,multiple_choice,exam,,Which Power Query step turns wide columns into rows?,Merge Queries|Append Queries|Unpivot|AutoFilter,2,,,Unpivot converts wide header columns into tidy Attribute-Value rows.
+1038,12,multiple_choice,exam,,Which Power Query action stacks tables with matching columns?,Merge Queries|Append Queries|Unpivot|XLOOKUP,1,,,Append Queries stacks rows vertically; Merge Queries joins columns side by side.
+1039,12,true_false,exam,,Power Query modifies your original source CSV files.,,false,,,Power Query reads external files read-only and loads results into Excel.
+1040,13,multiple_choice,exam,,Which structure helps Copilot in Excel analyze data reliably?,Excel Table|Merged cells|Blank rows|Sparkline,0,,,Copilot in Excel works best on structured Excel Tables (Ctrl+T).
+1041,13,multiple_choice,exam,,Which function loads an Excel range inside =PY?,`xl()` function|XLOOKUP|`INDEX()`|SUMIF,0,,,"Inside =PY formulas, xl() reads Excel cells, ranges, or Tables into Python."
+1042,13,true_false,exam,,Python in Excel runs =PY in Microsoft cloud.,,true,,,Microsoft runs Python in Excel in secure cloud containers with Pandas preinstalled.

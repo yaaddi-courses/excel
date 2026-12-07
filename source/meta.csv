@@ -1,0 +1,2 @@
+slug,title,description,version,author,color,icon,image,min_app_version
+excel,Microsoft Excel,"Master Microsoft Excel from grid basics and essential formulas to XLOOKUP, dynamic arrays, charts, PivotTables, Power Query, Copilot, and Python in Excel.",0.1.0,Yaaddi,#217346,grid-outline,cover.png,1.2.0
