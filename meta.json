@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "excel.yaaddi",
   "minAppVersion": "1.2.0",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "tags": [
     "excel",
     "spreadsheets",
@@ -18,6 +18,11 @@
       "version": "0.1.0",
       "date": "2026-12-02",
       "notes": "First release: 18 decks, 412 cards, and 19 articles on Excel from formulas to PivotTables, Power Query, Copilot, and Python in Excel."
+    },
+    {
+      "version": "0.1.1",
+      "date": "2026-12-25",
+      "notes": "Updated course cover and fixed a matching exercise."
     }
   ],
   "yaaddiFile": "excel.yaaddi"

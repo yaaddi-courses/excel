@@ -163,7 +163,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 105,5,multiple_choice,exercise,97,"A1 is 'INV-2026'. `=LEFT(A1,3)` returns:",2026|INV-|INV|-20,2,,,"`LEFT('INV-2026', 3)` returns the first 3 characters: 'INV'."
 106,5,select_blank,exercise,97,"`=RIGHT(___, 4) = ""2026""`:","""INV-2026""|""INV-2025""|""2026-INV""|""INV-2024""",0,,,"Only `""INV-2026""` ends with the 4 characters `""2026""`."
 107,5,multiple_choice,exercise,97,"A1 is 'AB-99-CD'. `=MID(A1,4,2)` returns:",AB|CD|99|-9,2,,,Starting at character 4 ('9') and taking 2 characters returns '99'.
-108,5,match_pairs,exercise,97,Match each text function on 'Excel 101'.,"LEFT(A1,5)↔Excel|RIGHT(A1,3)↔101|LEN(A1)↔9|MID(A1,7,3)↔101",,,,"`LEFT()` starts at the front, `RIGHT()` at the end, `MID()` anywhere, and `LEN()` counts all characters."
+108,5,match_pairs,exercise,97,Match each text function on 'Excel 101'.,"LEFT(A1,5)↔Excel|RIGHT(A1,3)↔101|LEN(A1)↔9|MID(A1,3,3)↔cel",,,,"`LEFT()` starts at the front, `RIGHT()` at the end, `MID()` anywhere, and `LEN()` counts all characters."
 109,5,multiple_choice,main,,Which function joins cells using a chosen delimiter?,CONCAT|TEXTJOIN|TEXTBEFORE|TEXTAFTER,1,,,TEXTJOIN adds a delimiter and can skip blanks; CONCAT joins directly; TEXTBEFORE and TEXTAFTER return the text before or after one.
 110,5,true_false,preview,109,TEXTJOIN and CONCAT join text; TEXTBEFORE and TEXTAFTER split.,,true,,,"Yes, TEXTJOIN joins with a delimiter, CONCAT joins directly, and TEXTBEFORE/TEXTAFTER split."
 111,5,code_fill,exercise,109,"Join A1:C1 with ', ' skipping blanks.","=___("", "",TRUE,A1:C1)|TEXTJOIN",,,,"`TEXTJOIN(delimiter, ignore_empty, text)` is ideal for building comma-separated strings."
