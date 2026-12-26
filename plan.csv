@@ -52,5 +52,5 @@ Tables & Analysis,Protection & Goal Seek,Protection and analysis checkpoint.,4,P
 Automation & Modern Excel,Power Query (Get & Transform),Power Query records repeatable cleaning steps from external files.,4,Power Query|Unpivot,Power Query|Unpivot,teach,224
 Automation & Modern Excel,Power Query (Get & Transform),Merge joins tables side by side while Append stacks rows.,4,Merge Queries|Append Queries,Merge Queries|Append Queries,teach,230
 Automation & Modern Excel,Modern Excel: Copilot & Python,Copilot in Excel drafts formulas and insights on Excel Tables.,5,Copilot in Excel,Copilot in Excel,teach,236
-Automation & Modern Excel,Modern Excel: Copilot & Python,Python in Excel runs =PY and xl() inside grid cells.,5,Python in Excel|xl() function,Python in Excel|xl() function,teach,240
+Automation & Modern Excel,Modern Excel: Copilot & Python,Python in Excel runs =PY and xl() inside grid cells.,5,Python in Excel|xl(),Python in Excel|xl() function,teach,240
 Automation & Modern Excel,Modern Excel: Copilot & Python,"Final checkpoint: Tables, PivotTables, Power Query and Modern Excel.",5,Excel Table|PivotTable|Power Query|XLOOKUP,,review,246

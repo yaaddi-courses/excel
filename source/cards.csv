@@ -17,7 +17,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 16,1,multiple_choice,exercise,13,Where do you type to jump straight to Z100?,Cell|Worksheet|Formula Bar|Name Box,3,,,Typing an address like Z100 into the Name Box and pressing Enter jumps straight there.
 17,1,match_pairs,exercise,13,Match each Excel element to what it shows.,Formula Bar↔Real cell contents|Name Box↔Active cell address|Cell↔One grid box|Cell range↔Block like A1:B5,,grid_formula_bar.png,,The Formula Bar shows contents; the Name Box shows the address.
 18,1,multiple_choice,exercise,13,Why check the Formula Bar instead of the Cell?,Resize columns|Hidden math|Add tab|Save file,1,grid_formula_bar.png,,"A Cell displays the calculated result, while the Formula Bar reveals the hidden expression."
-19,1,select_blank,exercise,13,Every Excel Formula begins with an ___ sign.,equals (=)|hash (#)|dollar ($)|colon (:),0,,,Typing = tells Excel to evaluate the Formula instead of storing plain text.
+19,1,select_blank,exercise,13,Every Excel Formula starts with this symbol: ___.,equals (=)|hash (#)|dollar ($)|colon (:),0,,,Typing = tells Excel to evaluate the Formula instead of storing plain text.
 20,1,multiple_choice,exercise,13,Which symbol starts a calculation in Excel?,=|#|$|:,0,,,Always start an Excel Formula with = in the cell or Formula Bar.
 21,1,multiple_choice,main,,Which shortcut jumps to the edge of data?,Ctrl+S|Ctrl+Z|Ctrl+Arrow|Ctrl+C,2,,,Ctrl+Arrow jumps to the last filled Cell before a blank; Ctrl+Shift+Arrow selects the Cell range down to that row.
 22,1,true_false,preview,21,Ctrl+Arrow jumps to the edge of data.,,true,,,"Yes, Ctrl+Arrow jumps across filled cells, and adding Shift selects the Cell range."
@@ -225,7 +225,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 258,7,multiple_choice,exercise,149,"A1:B2=(1,Ada),(2,Bob). `=VLOOKUP(2,A1:B2,2,FALSE)` returns:",1|Ada|Bob|#N/A,2,,,"`VLOOKUP` finds `2` in leftmost column A and returns column 2: `""Bob""`."
 259,7,multiple_choice,exercise,149,"A1:B2=(Jan,Feb)/(10,20). `=HLOOKUP(""Feb"",A1:B2,2,FALSE)` returns:",10|Feb|20|Jan,2,,,"`HLOOKUP` finds `""Feb""` in top row 1 and returns row 2: `20`."
 260,7,select_blank,exercise,155,"`=INDEX({""Pen"",""Book"",""Bag""}, ___) = ""Book""`:",1|2|3|4,1,,,"`""Book""` sits at position `2` inside `{""Pen"",""Book"",""Bag""}`."
-161,8,multiple_choice,main,,What is XLOOKUP's default match behavior?,Approximate|Exact match|Wildcard|Sorted only,1,grid_xlookup.png,,"XLOOKUP defaults to exact match, searches any direction, survives inserted columns, and replaces VLOOKUP and `INDEX()`. Fourth argument: fallback."
+161,8,multiple_choice,main,,"By default, XLOOKUP looks for:",Approximate|Exact match|Wildcard|Sorted only,1,grid_xlookup.png,,"XLOOKUP defaults to exact match, searches any direction, survives inserted columns, and replaces VLOOKUP and `INDEX()`. Fourth argument: fallback."
 162,8,true_false,preview,161,XLOOKUP searches any direction with a built-in fallback.,,true,grid_xlookup.png,,"Yes, XLOOKUP replaces VLOOKUP and `INDEX()`/`MATCH()` with exact match by default."
 163,8,code_fill,exercise,161,Look up E1 in A2:A10 and return from B2:B10.,"=___(E1,A2:A10,B2:B10)|XLOOKUP",,grid_xlookup.png,,"XLOOKUP takes lookup_value, lookup_array, and return_array separately."
 164,8,select_blank,exercise,161,"Fallback 'None' in XLOOKUP: =XLOOKUP(E1,A2:A10,B2:B10,___).","""None""|TRUE|FALSE|0",0,,,XLOOKUP's 4th argument handles missing values without wrapping in IFERROR.
@@ -237,7 +237,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 170,8,code_fill,exercise,167,Sum D2:D10 where A2:A10='West' and B2:B10>100.,"=___(D2:D10,A2:A10,""West"",B2:B10,"">100"")|SUMIFS",,,,SUMIFS puts sum_range first followed by each criteria range and condition.
 171,8,code_fill,exercise,167,Look up G1 in B2:B9 and return A2:A9.,"=___(G1,B2:B9,A2:A9)|XLOOKUP",,,,XLOOKUP easily looks to the left (returning column A from a match in column B).
 261,8,multiple_choice,exercise,161,"IDs=(101,102), Names=(Ada,Bob). `=XLOOKUP(102,A:A,B:B)` returns:",Ada|102|Bob|#N/A,2,grid_xlookup.png,,"`XLOOKUP` finds `102` in `A:A` and returns `""Bob""` from `B:B`."
-172,9,multiple_choice,main,,Which error means a spill is blocked?,#DIV/0!|#SPILL!|#N/A|#VALUE!,1,,,Dynamic array results spill into neighboring cells; #SPILL! means blocked. `FILTER()` keeps matching rows; its third argument covers no matches.
+172,9,multiple_choice,main,,Which error means dynamic output is blocked?,#DIV/0!|#SPILL!|#N/A|#VALUE!,1,,,Dynamic array results spill into neighboring cells; #SPILL! means blocked. `FILTER()` keeps matching rows; its third argument covers no matches.
 173,9,true_false,preview,172,Dynamic array formulas spill results into neighboring cells.,,true,grid_spill.png,,"Yes, a Dynamic array spills automatically, and `FILTER()` extracts matching rows."
 174,9,code_fill,exercise,172,Extract rows from A2:C10 where C2:C10>100.,"=___(A2:C10,C2:C10>100)|FILTER()",,,,"`FILTER(array, include)` spills every row where the condition is true."
 175,9,select_blank,exercise,172,"Fallback 'Empty' in FILTER(): =FILTER(A2:C10,C2:C10>100,___).","""Empty""|TRUE|FALSE|0",0,,,`FILTER()`'s 3rd argument (if_empty) prevents #CALC! when nothing matches.
@@ -267,7 +267,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 195,10,select_blank,exercise,192,Text to Columns turns one column into ___.,Several columns|One total|A chart|Fewer rows,0,,,"Text to Columns splits one column into several, by delimiter or fixed width."
 196,10,match_pairs,exercise,192,Match each cleaning tool to its effect.,AutoFilter↔Hide non-matching rows|Remove Duplicates↔Delete repeat rows|Text to Columns↔Split delimited column,,,,Each built-in tool solves a common messy-data cleanup task.
 197,10,multiple_choice,exercise,192,Does AutoFilter delete hidden rows from the Worksheet?,Yes|No|Only blanks|Only numbers,1,,,AutoFilter only hides non-matching rows from view without deleting them.
-198,10,multiple_choice,exercise,192,Need a non-destructive distinct list? Use:,`UNIQUE()`|Remove Duplicates|Flash Fill|AutoFilter,0,,,`UNIQUE()` creates a live spilled list while leaving your original source data untouched.
+198,10,multiple_choice,exercise,192,Need a non-destructive distinct list? Use:,UNIQUE()|Remove Duplicates|Flash Fill|AutoFilter,0,,,`UNIQUE()` creates a live spilled list while leaving your original source data untouched.
 199,10,multiple_choice,exercise,192,Need a non-destructive split of First Last?,Flash Fill|AutoFilter|Remove Duplicates|`SUM()`,0,,,"Flash Fill splits text non-destructively, whereas Text to Columns overwrites columns."
 200,10,multiple_choice,main,,Which feature creates an in-cell dropdown list?,AutoFilter|Data Validation|Conditional Formatting|Flash Fill,1,,,Data Validation restricts input (like dropdown lists); Conditional Formatting styles cells by rules.
 201,10,true_false,preview,200,Conditional Formatting highlights cells while Data Validation restricts input.,,true,,,"Yes, Conditional Formatting styles cells dynamically, and Data Validation creates dropdowns."
@@ -275,20 +275,20 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 203,10,multiple_choice,exercise,200,Which rule prevents typos in a Status column?,Data Validation|Conditional Formatting|AutoFill|Flash Fill,0,,,Data Validation with a List rule forces users to pick from valid choices.
 204,10,match_pairs,exercise,200,Match each feature to what it controls.,Conditional Formatting↔Colors and icons|Data Validation↔Allowed cell inputs|AutoFilter↔Visible rows,,excel_cond_fmt.png,,Formatting changes appearance; Validation guards data entry.
 205,10,multiple_choice,exercise,200,Can Conditional Formatting use a custom Formula like =$C2>100?,Yes|No|Only `SUM()`|Only dates,0,,,Custom formulas in Conditional Formatting let you highlight entire rows based on one cell.
-306,16,multiple_choice,main,,Which chart shows a monthly trend?,Name Box|Print Area|Line chart|Excel Table,2,,,"Insert-tab charts: a Line chart shows change over time; a Column chart compares groups. Print Area, Name Box and Excel Table aren't charts."
+306,16,multiple_choice,main,,Which visual shows a monthly trend?,Column chart|Pie chart|Line chart|Scatter chart,2,,,"A Line chart shows change over time. Column charts compare groups, Pie charts show shares, and Scatter charts plot number pairs."
 307,16,true_false,preview,306,A Column chart compares values across groups.,,true,,,"Yes, bar heights make groups easy to compare."
 308,16,multiple_choice,exercise,306,Chart to compare five shops' sales?,Column chart|Line chart|Excel Table|AutoFilter,0,,,A Column chart suits separate groups. A line implies order; a table and AutoFilter only organize rows.
-309,16,select_blank,exercise,306,Show twelve months of change using a ___.,Column chart|Line chart|Excel Table|AutoFilter,1,,,A Line chart connects points in time order.
+309,16,select_blank,exercise,306,Show twelve months of change using a ___.,Column chart|Line chart|Pie chart|Bar chart,1,,,A Line chart connects points in time order.
 310,16,multiple_choice,exercise,306,Which tab inserts a Column chart?,Review|View|Insert|Data,2,,,"Charts live on the Insert tab, not View, Review or Data."
 311,16,match_pairs,exercise,306,Match each chart to its use.,Column chart↔Compare groups|Line chart↔Show trend,,,,Pick by the question you ask.
 312,16,multiple_choice,main,,Which chart shows shares of one total?,Pie chart|Line chart|Column chart|Excel Table,0,,,"A Pie chart splits one whole and suits few slices. Line charts show trends, columns compare and a table lists."
 313,16,true_false,preview,312,A Pie chart works best with few slices.,,true,,,"Yes, many thin slices are hard to compare."
-314,16,select_blank,exercise,312,Budget shares of one total suit a ___.,Excel Table|Line chart|Pie chart|AutoFilter,2,,,A Pie chart shows each share of the whole.
+314,16,select_blank,exercise,312,Budget shares of one total suit a ___.,Column chart|Line chart|Pie chart|Scatter chart,2,,,A Pie chart shows each share of the whole.
 315,16,multiple_choice,exercise,312,Twenty categories: avoid which chart?,Line chart|Column chart|Excel Table|Pie chart,3,,,Twenty slices are unreadable. Columns or a table handle many categories better than a line.
 316,16,multiple_choice,main,,What tells which color means what?,Legend|Axis title|Name Box|Formula Bar,0,,,The Legend names each series. An Axis title names a scale; the other two belong to cells.
 317,16,true_false,preview,316,An Axis title says what an axis measures.,,true,,,"Yes, for example Sales in dollars."
 318,16,select_blank,exercise,316,Two lines on one chart need a ___.,Print Area|Name Box|Legend|Wildcard,2,,,The Legend tells the lines apart.
-319,16,select_blank,exercise,316,Label the money scale with an ___.,AutoFilter|Excel Table|Name Box|Axis title,3,,,An Axis title states the unit being measured.
+319,16,select_blank,exercise,316,Money scale label: ___.,AutoFilter|Excel Table|Name Box|Axis title,3,,,An Axis title states the unit being measured.
 320,16,match_pairs,exercise,316,Match each chart part to its job.,Legend↔Names series|Axis title↔Names scale|Chart title↔Names topic,,,,Clear labels let a chart stand alone.
 321,16,multiple_choice,exercise,316,A one-series chart rarely needs a:,Chart title|Legend|Axis title|Data source,1,,,With one series a Legend adds little; titles still help readers.
 322,16,multiple_choice,main,,Which suits shares of one total?,Line chart|Custom Sort|Pie chart|Print Area,2,,,A Pie chart shows shares. A Line chart shows trends; Custom Sort orders rows and Print Area prints.
@@ -307,7 +307,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 215,11,true_false,preview,214,"Slicers, Timelines, PivotCharts, and Sparklines power Excel dashboards.",,true,,,"Yes, Slicers/Timelines filter visually, PivotCharts plot Pivots, and Sparklines fit inside cells."
 216,11,select_blank,exercise,214,A clickable button panel filtering PivotTables is a ___.,Slicer|Timeline|Sparkline|PivotChart,0,,,"Slicers give users clean, one-click filter buttons that can connect multiple PivotTables."
 217,11,select_blank,exercise,214,A tiny chart inside one cell is a ___.,PivotChart|Slicer|Timeline|Sparkline,3,,,Sparklines sit inside worksheet cells next to numbers to show quick visual trends.
-218,11,select_blank,exercise,214,A chart linked to a PivotTable is a ___.,Sparkline|PivotChart|Slicer|Excel Table,1,excel_chart.png,,A PivotChart updates automatically whenever you filter or rearrange its PivotTable.
+218,11,select_blank,exercise,214,A chart linked to a PivotTable is a ___.,Sparkline|PivotChart|Slicer|Data Table,1,excel_chart.png,,A PivotChart updates automatically whenever you filter or rearrange its PivotTable.
 219,11,match_pairs,exercise,214,Match each visual tool to its description.,Slicer↔Category filter buttons|Timeline↔Date slider filter|PivotChart↔Chart linked to Pivot|Sparkline↔Tiny in-cell chart,,excel_chart.png,,These four visual elements turn raw PivotTables into interactive dashboards.
 220,11,multiple_choice,exercise,214,PivotTables share data. Can one Slicer filter both?,Yes|No|Only charts|Only dates,0,,,"Yes, Report Connections links one Slicer to several PivotTables built on the same source data."
 221,11,multiple_choice,exercise,214,Which visual lives inside a single grid Cell?,PivotChart|Sparkline|Slicer|Timeline,1,,,Only a Sparkline renders directly inside the background of a single Cell.
@@ -339,11 +339,11 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 233,12,multiple_choice,exercise,230,Merge Queries works most like which Excel formula?,`SUM()`|`XLOOKUP`|`TRIM()`|`COUNT()`,1,,,"Merge Queries matches a key column between two tables, similar to XLOOKUP."
 234,12,match_pairs,exercise,230,Match each Power Query combine mode to its direction.,Merge Queries↔Join side by side|Append Queries↔Stack top to bottom|Unpivot↔Wide to tall rows,,,,Merge widens a table with matched columns; Append lengthens it with stacked rows.
 235,12,multiple_choice,exercise,230,Which action widens a table using a matching ID?,Merge Queries|Append Queries|Unpivot|AutoFilter,0,,,Merge Queries joins matching rows from a second table into new columns.
-236,13,multiple_choice,main,,Which structure helps Copilot in Excel read data best?,Excel Table|Merged cells|Blank rows|PivotChart,0,,,Copilot in Excel drafts formulas and suggests charts. An Excel Table (Ctrl+T) or a clean range with headers works best.
+236,13,multiple_choice,main,,Which layout helps Copilot read worksheet data best?,Excel Table|Merged cells|Blank rows|PivotChart,0,,,Copilot in Excel drafts formulas and suggests charts. An Excel Table (Ctrl+T) or a clean range with headers works best.
 237,13,true_false,preview,236,Copilot in Excel drafts formulas on Excel Tables.,,true,,,"Yes, Copilot in Excel works on structured Excel Tables to suggest formulas and charts."
 238,13,select_blank,exercise,236,Use ___ to ask plain-English questions about Table trends.,Copilot|Power Query|AutoSum|Flash Fill,0,,,"Copilot in Excel translates natural-language prompts into formulas, highlights, and charts."
 239,13,multiple_choice,exercise,236,Always do what after Copilot writes a Formula?,Verify result|Hide bar|Paste Values|Delete Table,0,,,"AI can misread column intent, so always inspect the generated Formula and verify output."
-240,13,multiple_choice,main,,Which function loads an Excel range inside =PY?,`xl()` function|XLOOKUP|Power Query|Name Box,0,,,"=PY runs Python in Microsoft's cloud; `xl()` loads an Excel range, such as a Table, into Pandas data."
+240,13,multiple_choice,main,,Which tool loads a worksheet range inside =PY?,xl()|XLOOKUP|Power Query|Name Box,0,,,"=PY runs Python in Microsoft's cloud; `xl()` loads an Excel range, such as a Table, into Pandas data."
 241,13,true_false,preview,240,Python in Excel runs =PY and `xl()` in cells.,,true,grid_py_excel.png,,"Yes, =PY runs Python and Pandas in the cloud, using `xl()` to read Excel ranges."
 242,13,select_blank,exercise,240,"Load A1:C10 inside =PY: =PY(df = ___(""A1:C10"")).",`xl`|`XLOOKUP`|`SUM()`|`FILTER()`,0,,,The `xl()` function bridges Excel ranges and Tables into Python DataFrames.
 243,13,select_blank,exercise,240,Type ___ to start Python in Excel.,=PY|=SUM|=IF|=XLOOKUP,0,,,Typing =PY switches the Formula Bar into Python mode inside Microsoft Excel.
