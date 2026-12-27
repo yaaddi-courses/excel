@@ -43,7 +43,7 @@ Notice that step 3 reads a position, not a particular order. If you sort again, 
 
 Freezing the top row does not repeat it on paper. People often see the headings on screen and expect them on page two. Screen and print are set separately, so set both when you need both.
 
-## Key points
+## Key points {#key-points}
 
 - Click one cell before sorting so whole rows move together.
 - Freezing keeps headings on screen only.

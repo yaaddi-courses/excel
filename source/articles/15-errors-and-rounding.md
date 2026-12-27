@@ -51,7 +51,7 @@ Hiding every error with a fallback value makes a sheet look clean while the caus
 
 Make each of the four errors on purpose in a blank file. Then fix them one at a time. You will recognize them much faster when they appear by accident.
 
-## Key points
+## Key points {#key-points}
 
 - Check the divisor, spelling, deleted cells and cell contents, depending on the error.
 - Undo is the fastest repair after a deletion.

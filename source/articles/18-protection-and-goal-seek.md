@@ -58,7 +58,7 @@ Test the file as if you were the person filling it in. Click every input and typ
 
 Color the input boxes so people can see where to type. A short note at the top saying what to fill in saves questions later.
 
-## Key points
+## Key points {#key-points}
 
 - Unlock input cells before protecting.
 - Protection prevents accidents; it is not strong security.

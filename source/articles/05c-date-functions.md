@@ -43,7 +43,7 @@ Because a date is a number, you can subtract one from another to get the days be
 
 A handy pattern finds the first day of the current month: `=EOMONTH(TODAY(), -1)+1`. It jumps to the end of last month and then steps forward one day.
 
-## Key points
+## Key points {#key-points}
 
 - `TODAY()` returns today's date; `NOW()` returns today's date and current time.
 - `EDATE` shifts a date by whole months; `EOMONTH` jumps to the last day of a month.

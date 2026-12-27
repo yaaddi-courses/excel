@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "excel.yaaddi",
   "minAppVersion": "1.2.0",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "tags": [
     "excel",
     "spreadsheets",
@@ -28,6 +28,11 @@
       "version": "0.1.2",
       "date": "2026-12-26",
       "notes": "Removed answer hints and upgraded chart practice choices."
+    },
+    {
+      "version": "0.1.3",
+      "date": "2026-12-27",
+      "notes": "Clearer wording and formatting in cards and articles. Sharper spreadsheet pictures and new deck pictures."
     }
   ],
   "yaaddiFile": "excel.yaaddi"

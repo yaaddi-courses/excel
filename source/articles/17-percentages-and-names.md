@@ -46,7 +46,7 @@ Write down what you spent on food last week and this week. Work out the change b
 
 Finally, check your shares. Together they should add up to 100%, allowing for small rounding differences. If they do not, one of your cells is probably missing from the total, or the total has moved when you copied the calculation.
 
-## Key points
+## Key points {#key-points}
 
 - Part divided by whole gives a share.
 - Change is measured against the old value.

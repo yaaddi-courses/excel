@@ -50,7 +50,7 @@ Choosing a chart for how it looks leads to confusion. Ask what the reader should
 
 Take any small list you know, such as hours spent on three activities. Draw it as columns and then as a pie. Decide which one lets a friend answer your question faster.
 
-## Key points
+## Key points {#key-points}
 
 - Use columns to compare groups and lines to show change over time.
 - Use a pie only for a few parts of one total.
