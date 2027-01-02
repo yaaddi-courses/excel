@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "excel.yaaddi",
   "minAppVersion": "1.2.0",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "tags": [
     "excel",
     "spreadsheets",
@@ -33,6 +33,11 @@
       "version": "0.1.3",
       "date": "2026-12-27",
       "notes": "Clearer wording and formatting in cards and articles. Sharper spreadsheet pictures and new deck pictures."
+    },
+    {
+      "version": "0.1.4",
+      "date": "2027-01-02",
+      "notes": "Updated pictures."
     }
   ],
   "yaaddiFile": "excel.yaaddi"
